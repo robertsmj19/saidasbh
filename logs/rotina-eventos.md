@@ -66,3 +66,12 @@
 - Eventos removidos: 0 (nenhum terminou há mais de 14 dias).
 - Teste de sintaxe: não necessário (EVPAD sem mudança).
 - Tag de backup: backup/pre-update-2026-11-19 (local, cópia em backups/2026-11-19/). Sem commit, nada mudou no EVPAD.
+
+## 2026-11-22 (rotina diária)
+
+- Fontes: Ziriguidum verificado no navegador do computador (1 evento em "Próximos eventos": 28/11, já no EVPAD). 3 Preto Bar não verificado: o pedido de permissão do WebFetch para o HojeAli expirou sem resposta; nenhuma outra via foi tentada.
+- Eventos novos: 0.
+- Eventos removidos: 10, todos de 5 a 7/11 (Projeto Quintalzinho no Jângal, Forró da Autêntica, Mariana Nunes e Marcelo Veronez interpretam Rita Lee, Elefante Groove, Bossa Sempre Nova, Cineclube Ibero-Americano, Chico Chico, Água Viva, Orquestra Mineira de Rock, Whindersson Nunes). EVPAD ficou com 45 eventos.
+- social.json regenerado (build-social + embed-social). Sem local novo, geocodificação não rodou.
+- Teste de sintaxe do JS: passou.
+- Tag de backup: backup/pre-update-2026-11-22 (cópia em backups/2026-11-22/).
