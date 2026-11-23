@@ -2033,5 +2033,20 @@
   "google": "https://www.google.com/search?q=Museu%20de%20Hist%C3%B3ria%20Natural%20e%20Jardim%20Bot%C3%A2nico%20da%20UFMG%20Santa%20In%C3%AAs%20Belo%20Horizonte",
   "instagram": "https://www.instagram.com/mhnjb_oficial/",
   "checked": true
+ },
+ "local-sala minas gerais, barro preto": {
+  "google": "https://www.google.com/search?q=Sala%20Minas%20Gerais%2C%20Barro%20Preto%20Belo%20Horizonte",
+  "instagram": null,
+  "checked": false
+ },
+ "local-igreja batista do barro preto": {
+  "google": "https://www.google.com/search?q=Igreja%20Batista%20do%20Barro%20Preto%20Belo%20Horizonte",
+  "instagram": null,
+  "checked": false
+ },
+ "local-cemitério do bonfim": {
+  "google": "https://www.google.com/search?q=Cemit%C3%A9rio%20do%20Bonfim%20Belo%20Horizonte",
+  "instagram": null,
+  "checked": false
  }
 }

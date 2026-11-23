@@ -2440,5 +2440,17 @@
   "lon": -43.9378,
   "approx": true,
   "src": "cidade"
+ },
+ "local-sala minas gerais, barro preto": {
+  "lat": -19.9272991,
+  "lon": -43.9567155,
+  "approx": false,
+  "src": "nominatim"
+ },
+ "local-igreja batista do barro preto": {
+  "lat": -19.9227358,
+  "lon": -43.9462801,
+  "approx": false,
+  "src": "nominatim"
  }
 }

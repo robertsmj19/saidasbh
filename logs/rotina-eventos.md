@@ -75,3 +75,14 @@
 - social.json regenerado (build-social + embed-social). Sem local novo, geocodificação não rodou.
 - Teste de sintaxe do JS: passou.
 - Tag de backup: backup/pre-update-2026-11-22 (cópia em backups/2026-11-22/).
+
+## 2026-11-23 (rotina semanal, semana de 23 a 29/11)
+
+- Fontes (7): 6 responderam, 1 parcial. Portal BH /eventos abriu (só a página 1 de 8; 1 evento aproveitado) e /eventos/gratuitos deu 404. Clib abriu (páginas 1 a 3 de 17; 6 eventos). Circuito Liberdade abriu (1 evento; MM Gerdau e Centro Cultural Unimed não verificados, sites não resolveram). Palácio das Artes: 2 eventos. CCBB BH: 4 eventos ("Carregar mais" não percorrido). Sesc Minas: 2 eventos. Cine Santa Tereza: 3 sessões do forumdoc.
+- Eventos propostos pelo planejamento: 18. Já existentes no EVPAD (Viva Mauricio, Karamazovianas, Picasso): 3, sem mudança. Descartados por mim por dado fraco: Casa dos Quadrinhos (página do evento não aberta) e Aconteceu, virou manchete (sem datas). Entraram para revisão: 10 (3 do forumdoc foram agrupados em 1).
+- Revisão (1 rodada): 7 aprovados, 3 reprovados e removidos: Exposição de Longa Duração CCBB (duplica o `ccbb` do SEED e aparece na terça, dia fechado), forumdoc.bh no Cine Santa Tereza (obs com erro no dia 26/11), Visita guiada ao Cemitério do Bonfim (a visita é só domingo 29/11 às 9h, a entrada espalhava pela semana). Os dois últimos podem voltar corrigidos na próxima rodada. Ajustes menores nos aprovados: "Lírico na Cidade" (nome da página) e link do Clib em "Salve a Compositora" (origem do preço).
+- Entraram 7 eventos. Preço null em Série BH Instrumental, Filarmônica em Câmara 6 e Elogio ao amor (página não confirma).
+- Eventos antigos removidos: 4 (FIQ BH, Fase de crescimento, O filho, a mãe e o bicho, Espetáculo Pai). EVPAD ficou com 48.
+- Geocodificação: Sala Minas Gerais e Igreja Batista do Barro Preto (exatas, conferidas no Barro Preto). Cemitério do Bonfim descartado junto com o evento. social.json regenerado.
+- Teste de sintaxe do JS: passou.
+- Tag de backup: backup/pre-update-2026-11-23 (cópia em backups/2026-11-23/).
