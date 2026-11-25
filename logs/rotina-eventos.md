@@ -86,3 +86,12 @@
 - Geocodificação: Sala Minas Gerais e Igreja Batista do Barro Preto (exatas, conferidas no Barro Preto). Cemitério do Bonfim descartado junto com o evento. social.json regenerado.
 - Teste de sintaxe do JS: passou.
 - Tag de backup: backup/pre-update-2026-11-23 (cópia em backups/2026-11-23/).
+
+## 2026-11-25 (rotina diária)
+
+- Fontes: Ziriguidum verificado no navegador do computador (2 eventos em "Próximos eventos": 26/11 e 28/11; o de 28/11 já estava no EVPAD). 3 Preto Bar não verificado: o pedido de permissão do WebFetch para o HojeAli expirou sem resposta; nenhuma outra via foi tentada.
+- Eventos novos: 1. "Quinta: DJ Vhinny convida", Ziriguidum, 26/11 às 22h, preço null (https://lets.events/e/quinta-dj-vhinny-convida/).
+- Eventos removidos: 3 (Segunda no Cine apresenta Amores Expressos, 9/11; Abertura do 12º Presépio Colaborativo, 10/11; Cineclube Comum: Visões Táteis 5, 10/11). EVPAD ficou com 46 eventos.
+- social.json regenerado (build-social + embed-social). Local já conhecido, geocodificação não rodou.
+- Teste de sintaxe do JS: passou.
+- Tag de backup: backup/pre-update-2026-11-25 (cópia em backups/2026-11-25/).
