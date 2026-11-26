@@ -95,3 +95,12 @@
 - social.json regenerado (build-social + embed-social). Local já conhecido, geocodificação não rodou.
 - Teste de sintaxe do JS: passou.
 - Tag de backup: backup/pre-update-2026-11-25 (cópia em backups/2026-11-25/).
+
+## 2026-11-26 (rotina diária)
+
+- Fontes: Ziriguidum verificado no navegador do computador (2 eventos em "Próximos eventos": 26/11 e 28/11, ambos já no EVPAD). 3 Preto Bar não verificado: o pedido de permissão do WebFetch para o HojeAli expirou sem resposta; nenhuma outra via foi tentada.
+- Eventos novos: 0.
+- Eventos removidos: 1 (2º Encontro da Música Mineira, a grande final, 11/11). EVPAD ficou com 45 eventos.
+- social.json regenerado (build-social + embed-social), sem mudança. Sem local novo, geocodificação não rodou.
+- Teste de sintaxe do JS: passou.
+- Tag de backup: backup/pre-update-2026-11-26 (cópia em backups/2026-11-26/).
