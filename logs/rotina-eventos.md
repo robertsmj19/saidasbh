@@ -104,3 +104,12 @@
 - social.json regenerado (build-social + embed-social), sem mudança. Sem local novo, geocodificação não rodou.
 - Teste de sintaxe do JS: passou.
 - Tag de backup: backup/pre-update-2026-11-26 (cópia em backups/2026-11-26/).
+
+## 2026-11-27 (rotina diária)
+
+- Fontes: Ziriguidum verificado no navegador do computador (1 evento em "Próximos eventos": 28/11, já no EVPAD). 3 Preto Bar não verificado: o pedido de permissão do WebFetch para o HojeAli expirou sem resposta; nenhuma outra via foi tentada.
+- Eventos novos: 0.
+- Eventos removidos: 1 (Projeto Quintalzinho no Jângal, 12/11). EVPAD ficou com 41 eventos (contagem direta das entradas; a de 26/11 devia ser 42, não 45).
+- social.json regenerado (build-social + embed-social), sem mudança. Sem local novo, geocodificação não rodou.
+- Teste de sintaxe do JS: passou.
+- Tag de backup: backup/pre-update-2026-11-27 (cópia em backups/2026-11-27/).
