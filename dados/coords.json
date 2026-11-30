@@ -2452,5 +2452,35 @@
   "lon": -43.9462801,
   "approx": false,
   "src": "nominatim"
+ },
+ "local-jack rock bar, funcionários": {
+  "lat": -19.9325162,
+  "lon": -43.9273183,
+  "approx": true,
+  "src": "bairro"
+ },
+ "local-museu inimá de paula": {
+  "lat": -19.9254533,
+  "lon": -43.9374016,
+  "approx": false,
+  "src": "nominatim"
+ },
+ "local-rota 677, padre eustáquio": {
+  "lat": -19.9143045,
+  "lon": -43.979356,
+  "approx": true,
+  "src": "bairro"
+ },
+ "local-câmerasete, centro": {
+  "lat": -19.9193308,
+  "lon": -43.9403488,
+  "approx": true,
+  "src": "bairro"
+ },
+ "local-ponto cultural cdl, boa viagem": {
+  "lat": -19.9284018,
+  "lon": -43.9349481,
+  "approx": true,
+  "src": "bairro"
  }
 }

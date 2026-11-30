@@ -113,3 +113,14 @@
 - social.json regenerado (build-social + embed-social), sem mudança. Sem local novo, geocodificação não rodou.
 - Teste de sintaxe do JS: passou.
 - Tag de backup: backup/pre-update-2026-11-27 (cópia em backups/2026-11-27/).
+
+## 2026-11-30 (rotina semanal, semana de 30/11 a 6/12)
+
+- Fontes: 7 de 7 abriram, com ressalvas. Portal BH 2 eventos usados (/eventos/gratuitos deu 404); Clib 9 (só 2 de 18 páginas de listagem vistas, 5/12 e 6/12 não apareceram); Circuito Liberdade 0 novos; Palácio das Artes 3 (listagem sem data nem preço, só 6 páginas abertas); CCBB BH 0 novos (já cadastrados, "Carregar mais" não expandido); Sesc Minas 1 (Karnak); Cine Santa Tereza 0 (sem sessões de 30/11 a 6/12 publicadas). Alguns itens vieram por mais de uma fonte.
+- Eventos propostos: 14. Aprovados: 12. Reprovados: 2, descartados.
+  - Mostra 5º Recorte FAMA BH: página e PDF não informam o local.
+  - Banda Karnak: Show Mesozóico: o link do Sesc não traz preço nem unidade; preço e local vinham da Clib, que não estava no objeto. Pode entrar na próxima rodada com o link da Clib (https://clib.com.br/eventos/banda-karnak-show-mesozoico, R$ 35, 21h, Sesc Palladium).
+- Eventos antigos removidos: 10 (terminaram antes de 16/11). EVPAD ficou com 46.
+- Geocodificação rodou: 1 ponto novo exato (Museu Inimá de Paula) e 4 aproximados por bairro (Jack Rock Bar, Rota 677, CâmeraSete, Ponto Cultural CDL), todos coerentes com o bairro. social.json regenerado.
+- Teste de sintaxe do JS: passou (antes e depois da revisão).
+- Tag de backup: backup/pre-update-2026-11-30 (cópia em backups/2026-11-30/).
