@@ -124,3 +124,15 @@
 - Geocodificação rodou: 1 ponto novo exato (Museu Inimá de Paula) e 4 aproximados por bairro (Jack Rock Bar, Rota 677, CâmeraSete, Ponto Cultural CDL), todos coerentes com o bairro. social.json regenerado.
 - Teste de sintaxe do JS: passou (antes e depois da revisão).
 - Tag de backup: backup/pre-update-2026-11-30 (cópia em backups/2026-11-30/).
+
+## 2026-12-01 (rotina diária)
+
+- Fontes: Ziriguidum verificado no navegador do computador (3 eventos em "Próximos eventos": 3/12, 23/12 e 30/12). 3 Preto Bar não verificado: o pedido de permissão do WebFetch para o HojeAli expirou sem resposta; nenhuma outra via foi tentada.
+- Eventos novos: 3, todos do Ziriguidum, preço null.
+  - "Quinta: DJ Vhinny convida", 3/12 às 22h (https://lets.events/e/quinta-dj-vhinny-convida-2/).
+  - "Quarta especial: Fim de ano no Ziriguidum", 23/12 às 22h (https://lets.events/e/quarta-especial-fim-de-ano-no-ziriguidun/).
+  - "Quarta especial: Fim de ano no Ziriguidum", 30/12 às 22h (https://lets.events/e/quarta-especial-fim-de-ano-no-ziriguidun-2/).
+- Eventos removidos: 0 (nenhum terminou antes de 17/11). EVPAD ficou com 49 eventos.
+- social.json regenerado (build-social + embed-social), sem mudança. Local já conhecido, geocodificação não rodou.
+- Teste de sintaxe do JS: passou.
+- Tag de backup: backup/pre-update-2026-12-01 (cópia em backups/2026-12-01/).
