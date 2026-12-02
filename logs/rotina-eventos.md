@@ -136,3 +136,14 @@
 - social.json regenerado (build-social + embed-social), sem mudança. Local já conhecido, geocodificação não rodou.
 - Teste de sintaxe do JS: passou.
 - Tag de backup: backup/pre-update-2026-12-01 (cópia em backups/2026-12-01/).
+
+## 2026-12-02 (rotina diária)
+
+- Fontes: Ziriguidum verificado no navegador do computador (5 eventos em "Próximos eventos": 3/12, 23/12, 26/12, 30/12 e 2/1). 3 Preto Bar não verificado: o pedido de permissão do WebFetch para o HojeAli expirou sem resposta; nenhuma outra via foi tentada.
+- Eventos novos: 2, ambos do Ziriguidum, preço null.
+  - "Sábado: DJs", 26/12 às 22h (https://lets.events/e/sabado-djs-4/).
+  - "Sábado: DJs", 2/1/2027 às 22h (https://lets.events/e/sabado-djs-5/).
+- Eventos removidos: 0 (nenhum terminou antes de 18/11). EVPAD ficou com 51 eventos.
+- social.json regenerado (build-social + embed-social), sem mudança. Local já conhecido, geocodificação não rodou.
+- Teste de sintaxe do JS: passou. CRLF preservado.
+- Tag de backup: backup/pre-update-2026-12-02 (cópia em backups/2026-12-02/).
