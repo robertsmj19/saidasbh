@@ -147,3 +147,12 @@
 - social.json regenerado (build-social + embed-social), sem mudança. Local já conhecido, geocodificação não rodou.
 - Teste de sintaxe do JS: passou. CRLF preservado.
 - Tag de backup: backup/pre-update-2026-12-02 (cópia em backups/2026-12-02/).
+
+## 2026-12-03 (rotina diária)
+
+- Fontes: Ziriguidum verificado no navegador do computador (5 eventos em "Próximos eventos": 3/12, 23/12, 26/12, 30/12 e 2/1, todos já no EVPAD). 3 Preto Bar não verificado: a leitura do HojeAli via WebFetch voltou sem conteúdo; nenhuma outra via foi tentada.
+- Eventos novos: 0.
+- Eventos removidos: 3 (terminaram antes de 19/11): Encantaria ancestral: Nzinga 40 anos (18/11), Sinfônica Pop: Celebrando a Liberdade, com Sandra Sá (18/11), Quarta especial: Baile da Vem Vem (Ziriguidum, 18/11). EVPAD ficou com 48 eventos.
+- social.json regenerado (build-social + embed-social), sem mudança. Sem local novo, geocodificação não rodou.
+- Teste de sintaxe do JS: passou. CRLF preservado.
+- Tag de backup: backup/pre-update-2026-12-03 (cópia em backups/2026-12-03/).
