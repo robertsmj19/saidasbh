@@ -166,3 +166,12 @@
 - social.json regenerado (build-social + embed-social), sem mudança. Sem local novo, geocodificação não rodou.
 - Teste de sintaxe do JS: passou. CRLF preservado.
 - Tag de backup: backup/pre-update-2026-12-04 (cópia em backups/2026-12-04/).
+
+## 2026-12-06 (rotina diária)
+
+- Fontes: Ziriguidum verificado no navegador do computador (4 eventos em "Próximos eventos": 23/12, 26/12, 30/12 e 2/1, todos já no EVPAD). 3 Preto Bar não verificado: o pedido de permissão do WebFetch para o HojeAli expirou sem resposta; nenhuma outra via foi tentada.
+- Eventos novos: 0.
+- Eventos removidos: 4 (terminaram antes de 22/11): Velhas Entre Linhas (20/11), Afrodiáspora: Edição Consciência Negra (20/11), Consciência Negra do 3Preto (3 Preto, 20/11), Samba tradicional + final da Sul-Americana (3 Preto, 21/11). EVPAD ficou com 41 eventos.
+- social.json regenerado (build-social + embed-social), sem mudança. Sem local novo, geocodificação não rodou.
+- Teste de sintaxe do JS: passou. CRLF preservado.
+- Tag de backup: backup/pre-update-2026-12-06 (cópia em backups/2026-12-06/).
