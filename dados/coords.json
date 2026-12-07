@@ -2482,5 +2482,35 @@
   "lon": -43.9349481,
   "approx": true,
   "src": "bairro"
+ },
+ "local-praça fuad noman, centro": {
+  "lat": -19.9193308,
+  "lon": -43.9403488,
+  "approx": true,
+  "src": "bairro"
+ },
+ "local-p7 criativo, centro": {
+  "lat": -19.9193308,
+  "lon": -43.9403488,
+  "approx": true,
+  "src": "bairro"
+ },
+ "local-pindorama, belo horizonte": {
+  "lat": -19.9093101,
+  "lon": -44.0200668,
+  "approx": false,
+  "src": "nominatim"
+ },
+ "local-centro cultural unimed-bh minas, lourdes": {
+  "lat": -19.9315166,
+  "lon": -43.943439,
+  "approx": true,
+  "src": "bairro"
+ },
+ "local-parque das mangabeiras": {
+  "lat": -19.9477099,
+  "lon": -43.9042993,
+  "approx": false,
+  "src": "nominatim"
  }
 }
