@@ -175,3 +175,13 @@
 - social.json regenerado (build-social + embed-social), sem mudança. Sem local novo, geocodificação não rodou.
 - Teste de sintaxe do JS: passou. CRLF preservado.
 - Tag de backup: backup/pre-update-2026-12-06 (cópia em backups/2026-12-06/).
+
+## 2026-12-07 (rotina semanal, semana de 7 a 13/12)
+
+- Fontes (de 7): 6 abriram, 1 falhou. Portal BH: /eventos abriu (só a página 1 de 7 lida, 1 evento), /eventos/gratuitos deu 404. Clib: 5 de 18 páginas lidas, 13 eventos (Sesc coberto por ele). Circuito Liberdade: abriu, 0 eventos (listagem sem preço nem link próprio). Palácio das Artes: 1 evento (já estava no EVPAD). CCBB BH: 2 eventos ("Carregar mais" não acionado; "A Vingança das Ninfas" não aberta). Sesc Minas: 403, não abriu. Cine Santa Tereza: 1 evento. Cobertura incompleta: Clib 6 a 18 e Portal BH 2 a 7 não foram lidos.
+- Eventos propostos: 16 pelo subagente. 3 já existiam no EVPAD (Viva Mauricio, Picasso, Viva o Filme) e não foram duplicados; 13 novos.
+- Auditoria: 13 aprovados, 0 reprovados. Ajuste após a revisão: Natal BH Iluminada passou a hora_conhecida:false, para o horário 18h30 (só da abertura) não aparecer em todos os dias.
+- Eventos antigos removidos: 5 (terminaram antes de 23/11): Eu e Meu Monstro, 55ª Mostra Japão, Mil maneiras de matar o tempo, Cine Santa Tereza programação de 17 a 22/11, 7 anos do Caldeirão do Simplicidade.
+- Geocodificação: 5 locais novos (2 exatos: Pindorama e Parque das Mangabeiras; 3 por bairro). social.json regenerado.
+- Teste de sintaxe do JS: passou. CRLF preservado.
+- Tag de backup: backup/pre-update-2026-12-07 (cópia em backups/2026-12-07/).
