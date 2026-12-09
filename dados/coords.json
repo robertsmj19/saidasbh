@@ -108,10 +108,10 @@
   "src": "bairro"
  },
  "palacio-artes": {
-  "lat": -19.9193308,
-  "lon": -43.9403488,
-  "approx": true,
-  "src": "bairro"
+  "lat": -19.92585,
+  "lon": -43.93352,
+  "approx": false,
+  "src": "nominatim"
  },
  "cine-st": {
   "lat": -19.9163137,
@@ -2812,5 +2812,41 @@
   "lon": -43.9373262,
   "approx": false,
   "src": "google"
+ },
+ "teatro-ccbb": {
+  "lat": -19.93217,
+  "lon": -43.93706,
+  "approx": false,
+  "src": "nominatim"
+ },
+ "teatro-galpao": {
+  "lat": -19.90829,
+  "lon": -43.91416,
+  "approx": false,
+  "src": "nominatim"
+ },
+ "teatro-palladium": {
+  "lat": -19.92357,
+  "lon": -43.93999,
+  "approx": false,
+  "src": "nominatim"
+ },
+ "teatro-feluma": {
+  "lat": -19.92408,
+  "lon": -43.93111,
+  "approx": false,
+  "src": "nominatim"
+ },
+ "teatro-marilia": {
+  "lat": -19.92635,
+  "lon": -43.93174,
+  "approx": false,
+  "src": "nominatim"
+ },
+ "teatro-minas": {
+  "lat": -19.93525,
+  "lon": -43.94101,
+  "approx": false,
+  "src": "nominatim"
  }
 }

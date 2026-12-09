@@ -2128,5 +2128,35 @@
   "google": "https://www.google.com/search?q=Pajuca%20Comida%20Mineira%20Savassi%20Belo%20Horizonte",
   "instagram": null,
   "checked": false
+ },
+ "teatro-ccbb": {
+  "google": "https://www.google.com/search?q=CCBB%20BH%20(teatros)%20Funcion%C3%A1rios%20Belo%20Horizonte",
+  "instagram": null,
+  "checked": false
+ },
+ "teatro-galpao": {
+  "google": "https://www.google.com/search?q=Galp%C3%A3o%20Cine%20Horto%20Horto%20Belo%20Horizonte",
+  "instagram": null,
+  "checked": false
+ },
+ "teatro-palladium": {
+  "google": "https://www.google.com/search?q=Sesc%20Palladium%20Centro%20Belo%20Horizonte",
+  "instagram": "https://www.instagram.com/sesc.palladium/",
+  "checked": false
+ },
+ "teatro-feluma": {
+  "google": "https://www.google.com/search?q=Teatro%20Feluma%20Santa%20Efig%C3%AAnia%20Belo%20Horizonte",
+  "instagram": null,
+  "checked": false
+ },
+ "teatro-marilia": {
+  "google": "https://www.google.com/search?q=Teatro%20Mar%C3%ADlia%20Santa%20Efig%C3%AAnia%20Belo%20Horizonte",
+  "instagram": "https://www.instagram.com/teatromariliabh/",
+  "checked": false
+ },
+ "teatro-minas": {
+  "google": "https://www.google.com/search?q=Teatro%20do%20Centro%20Cultural%20Unimed-BH%20Minas%20Lourdes%20Belo%20Horizonte",
+  "instagram": null,
+  "checked": false
  }
 }

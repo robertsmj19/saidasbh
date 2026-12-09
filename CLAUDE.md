@@ -78,6 +78,10 @@ Mesmo esquema da aba Forró, com o array `SAMBA` (fonte: guia do BHAZ de 2/12/20
 
 Categoria `barato` no `SEED` (ids `bb-*`), com restaurantes baratos que o usuário indicou e confirmou em dezembro de 2026: Mineirinho I, Recanto Mineiro, Cheiro Verde (o da Rua dos Tupis, 495; há outros dois no Centro), Expressa Gula, Mala e Cuia 350 e Pajuca. Endereço, horário e coordenada vêm do Google Maps, consultado pelo navegador do usuário (`src: 'google'` no `COORDS`), por isso `ok:false` ("conferir antes"). `almoco:true` mostra a etiqueta "só almoço" no cartão. Preço ainda `null` em todos (o usuário pode informar). O Pajuca não tem horário no Google.
 
+## Teatro
+
+Categoria `teatro` no `SEED` (ids `teatro-*`): os teatros que o usuário acompanha (CCBB, Galpão Cine Horto, Sesc Palladium, Teatro Feluma, Teatro Marília, Teatro do Centro Cultural Unimed-BH Minas, Palácio das Artes). São cartões de espaço, não de espetáculo: o `link` leva à agenda de cada um e a nota diz "dias conforme a programação". Espetáculos com data entram no `EVPAD` como qualquer evento. As agendas também estão no `FSEED` com `pri:1`. O Feluma não tem site de programação encontrado; o link é a busca no Maps. Coordenadas exatas do Nominatim (dez/2026); o Palácio usa o `lugar` `palacio-artes`, que teve a coordenada corrigida pro prédio.
+
 ## Pendências
 
 
