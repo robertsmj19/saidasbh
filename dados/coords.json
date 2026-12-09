@@ -2656,5 +2656,125 @@
   "lon": -44.0841,
   "approx": true,
   "src": "nominatim-rua"
+ },
+ "samba:rua diamantina, 492, lagoinha": {
+  "lat": -19.90526,
+  "lon": -43.94356,
+  "approx": true,
+  "src": "nominatim-rua"
+ },
+ "samba:rua josé ildeu gramiscelli, 301, bonfim": {
+  "lat": -19.90948,
+  "lon": -43.94798,
+  "approx": true,
+  "src": "nominatim-rua"
+ },
+ "samba:rua andiroba, 20, são paulo": {
+  "lat": -19.86554,
+  "lon": -43.92553,
+  "approx": true,
+  "src": "nominatim-rua"
+ },
+ "samba:espaço da cleidinha, av. josé bonifácio, 236, são cristóvão": {
+  "lat": -19.90417,
+  "lon": -43.94573,
+  "approx": true,
+  "src": "nominatim-rua"
+ },
+ "samba:av. cristiano machado, 9.223, são bernardo": {
+  "lat": -19.84451,
+  "lon": -43.93297,
+  "approx": true,
+  "src": "nominatim-rua"
+ },
+ "samba:av. pedro ii, 3.608, jardim montanhês": {
+  "lat": -19.91392,
+  "lon": -43.95381,
+  "approx": true,
+  "src": "nominatim-rua"
+ },
+ "samba:rua heráclito mourão de miranda, 1830, castelo": {
+  "lat": -19.8793,
+  "lon": -43.9996,
+  "approx": true,
+  "src": "nominatim-rua"
+ },
+ "samba:rua garças, 83, santo andré": {
+  "lat": -19.90237,
+  "lon": -43.95482,
+  "approx": true,
+  "src": "nominatim-rua"
+ },
+ "samba:av. francisco sá, prado": {
+  "lat": -19.92961,
+  "lon": -43.95983,
+  "approx": true,
+  "src": "nominatim-rua"
+ },
+ "samba:rua antônio bandeira, 31, tupi": {
+  "lat": -19.83678,
+  "lon": -43.9154,
+  "approx": true,
+  "src": "nominatim-rua"
+ },
+ "samba:rua madureira, 293, aparecida": {
+  "lat": -19.89186,
+  "lon": -43.9528,
+  "approx": true,
+  "src": "nominatim-rua"
+ },
+ "samba:rua joaquim gouveia, 361, são paulo": {
+  "lat": -19.86809,
+  "lon": -43.92522,
+  "approx": true,
+  "src": "nominatim-rua"
+ },
+ "samba:viaduto santa tereza": {
+  "lat": -19.92094,
+  "lon": -43.93624,
+  "approx": false,
+  "src": "nominatim"
+ },
+ "samba:av. pedro ii, 2725, carlos prates": {
+  "lat": -19.90974,
+  "lon": -43.96528,
+  "approx": true,
+  "src": "nominatim-rua"
+ },
+ "samba:rua alabandina, 619, caiçara": {
+  "lat": -19.89289,
+  "lon": -43.96904,
+  "approx": true,
+  "src": "nominatim-rua"
+ },
+ "samba:rua itararé, 566, concórdia": {
+  "lat": -19.90066,
+  "lon": -43.93964,
+  "approx": true,
+  "src": "nominatim-rua"
+ },
+ "samba:avenida brasil, 41, santa efigênia": {
+  "lat": -19.92763,
+  "lon": -43.928,
+  "approx": true,
+  "src": "nominatim-rua"
+ },
+ "samba:rua manicoré, 278, cachoeirinha": {
+  "lat": -19.88482,
+  "lon": -43.94441,
+  "approx": true,
+  "src": "nominatim-rua"
+ },
+ "samba:rua conceição pinto ferreira, alto caiçara": {
+  "lat": -19.89812,
+  "lon": -43.9744,
+  "approx": true,
+  "src": "nominatim-rua"
+ },
+ "samba:rua juramento, 202, pompéia": {
+  "lat": -19.91761,
+  "lon": -43.90243,
+  "approx": true,
+  "src": "nominatim-rua"
  }
 }
