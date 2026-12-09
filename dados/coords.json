@@ -180,28 +180,28 @@
   "src": "bairro"
  },
  "duo-tripfood": {
-  "lat": -19.8390847,
-  "lon": -43.977884,
+  "lat": -19.84636,
+  "lon": -43.97604,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "duo-allmar": {
-  "lat": -19.856814,
-  "lon": -43.9676434,
+  "lat": -19.86302,
+  "lon": -43.97627,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "duo-bebedouro": {
-  "lat": -19.856814,
-  "lon": -43.9676434,
+  "lat": -19.86278,
+  "lon": -43.97597,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "duo-amadis": {
-  "lat": -19.8730839,
-  "lon": -43.9783029,
+  "lat": -19.87146,
+  "lon": -43.98679,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "duo-buteco-rod": {
   "lat": -19.8743166,
@@ -210,58 +210,58 @@
   "src": "nominatim"
  },
  "duo-labrasa": {
-  "lat": -19.8730839,
-  "lon": -43.9783029,
+  "lat": -19.87146,
+  "lon": -43.98679,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "duo-juveninha": {
-  "lat": -19.8793017,
-  "lon": -43.9995988,
+  "lat": -19.87778,
+  "lon": -43.99383,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "duo-pie": {
-  "lat": -19.8793017,
-  "lon": -43.9995988,
+  "lat": -19.88405,
+  "lon": -43.99662,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "duo-sr-espeto": {
-  "lat": -19.8793017,
-  "lon": -43.9995988,
+  "lat": -19.88185,
+  "lon": -43.99934,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-477-pizzeria": {
-  "lat": -19.9632256,
-  "lon": -43.945101,
+  "lat": -19.9651,
+  "lon": -43.94944,
   "approx": true,
-  "src": "bairro"
+  "src": "nominatim-rua"
  },
  "dg-68-la-pizzeria-lourdes-presencialretirada": {
-  "lat": -19.9315166,
-  "lon": -43.943439,
+  "lat": -19.93425,
+  "lon": -43.94633,
   "approx": true,
-  "src": "bairro"
+  "src": "nominatim-rua"
  },
  "dg-a2-bistro": {
-  "lat": -19.8731642,
-  "lon": -43.9338075,
+  "lat": -19.87222,
+  "lon": -43.93659,
   "approx": true,
-  "src": "bairro"
+  "src": "nominatim-rua"
  },
  "dg-avra": {
-  "lat": -19.9315166,
-  "lon": -43.943439,
-  "approx": true,
-  "src": "bairro"
+  "lat": -19.93201,
+  "lon": -43.94632,
+  "approx": false,
+  "src": "nominatim"
  },
  "dg-aje-bistro-bar-presencial": {
-  "lat": -19.9148921,
-  "lon": -43.9170461,
+  "lat": -19.91694,
+  "lon": -43.9131,
   "approx": true,
-  "src": "bairro"
+  "src": "nominatim-rua"
  },
  "dg-akane-cozinha-japonesa": {
   "lat": -19.9802752,
@@ -270,28 +270,28 @@
   "src": "bairro"
  },
  "dg-aleixo-pizzaria": {
-  "lat": -19.9315166,
-  "lon": -43.943439,
-  "approx": true,
-  "src": "bairro"
+  "lat": -19.93382,
+  "lon": -43.94226,
+  "approx": false,
+  "src": "nominatim"
  },
  "dg-alentos-sorvetes-artesanais-buritis": {
-  "lat": -19.9765791,
-  "lon": -43.9674165,
+  "lat": -19.97445,
+  "lon": -43.97595,
   "approx": true,
-  "src": "bairro"
+  "src": "nominatim-rua"
  },
  "dg-alentos-sorvetes-artesanais-mercado-novo": {
-  "lat": -19.9193308,
-  "lon": -43.9403488,
+  "lat": -19.91969,
+  "lon": -43.94423,
   "approx": true,
-  "src": "bairro"
+  "src": "nominatim-rua"
  },
  "dg-alguidares": {
-  "lat": -19.9490187,
-  "lon": -43.9269053,
+  "lat": -19.95374,
+  "lon": -43.92919,
   "approx": true,
-  "src": "bairro"
+  "src": "nominatim-rua"
  },
  "dg-almanaque-anchieta": {
   "lat": -19.9455282,
@@ -306,34 +306,34 @@
   "src": "bairro"
  },
  "dg-amado-lourdes": {
-  "lat": -19.9315166,
-  "lon": -43.943439,
+  "lat": -19.93153,
+  "lon": -43.9414,
   "approx": true,
-  "src": "bairro"
+  "src": "nominatim-rua"
  },
  "dg-american-day-castelo": {
-  "lat": -19.8793017,
-  "lon": -43.9995988,
+  "lat": -19.88191,
+  "lon": -43.99925,
   "approx": true,
-  "src": "bairro"
+  "src": "nominatim-rua"
  },
  "dg-american-day": {
-  "lat": -19.9325162,
-  "lon": -43.9273183,
-  "approx": true,
-  "src": "bairro"
+  "lat": -19.93948,
+  "lon": -43.93605,
+  "approx": false,
+  "src": "photon"
  },
  "dg-amoreira-71": {
-  "lat": -19.9405557,
-  "lon": -43.918423,
+  "lat": -19.94036,
+  "lon": -43.92002,
   "approx": true,
-  "src": "bairro"
+  "src": "nominatim-rua"
  },
  "dg-amy-wine-bar": {
-  "lat": -19.9900458,
-  "lon": -43.9631249,
-  "approx": true,
-  "src": "bairro"
+  "lat": -19.98906,
+  "lon": -43.95699,
+  "approx": false,
+  "src": "nominatim"
  },
  "dg-ancho": {
   "lat": -19.9316842,
@@ -342,58 +342,58 @@
   "src": "nominatim"
  },
  "dg-angelas-pizza-bar": {
-  "lat": -19.937246,
-  "lon": -43.9355817,
+  "lat": -19.93779,
+  "lon": -43.93964,
   "approx": true,
-  "src": "bairro"
+  "src": "nominatim-rua"
  },
  "dg-anoz-gastrobar": {
-  "lat": -19.8722536,
-  "lon": -43.9829877,
+  "lat": -19.8645,
+  "lon": -43.98314,
   "approx": true,
-  "src": "bairro"
+  "src": "nominatim-rua"
  },
  "dg-vino-buritis": {
-  "lat": -19.9765791,
-  "lon": -43.9674165,
+  "lat": -19.97085,
+  "lon": -43.96536,
   "approx": true,
-  "src": "bairro"
+  "src": "nominatim-rua"
  },
  "dg-asia-emporium": {
-  "lat": -19.947659,
-  "lon": -43.9375095,
+  "lat": -19.94166,
+  "lon": -43.93647,
   "approx": true,
-  "src": "bairro"
+  "src": "nominatim-rua"
  },
  "dg-axado-restaurante-e-bar": {
-  "lat": -19.9765791,
-  "lon": -43.9674165,
-  "approx": true,
-  "src": "bairro"
+  "lat": -19.97895,
+  "lon": -43.97662,
+  "approx": false,
+  "src": "nominatim"
  },
  "dg-azougue-parrila": {
-  "lat": -19.9405557,
-  "lon": -43.918423,
+  "lat": -19.94036,
+  "lon": -43.92002,
   "approx": true,
-  "src": "bairro"
+  "src": "nominatim-rua"
  },
  "dg-badejo-sao-pedro": {
-  "lat": -19.947659,
-  "lon": -43.9375095,
+  "lat": -19.94744,
+  "lon": -43.93555,
   "approx": true,
-  "src": "bairro"
+  "src": "nominatim-rua"
  },
  "dg-bag-burger": {
-  "lat": -19.9051336,
-  "lon": -43.9749872,
-  "approx": true,
-  "src": "bairro"
+  "lat": -19.90494,
+  "lon": -43.97184,
+  "approx": false,
+  "src": "nominatim"
  },
  "dg-baladin": {
-  "lat": -19.9493624,
-  "lon": -43.9325869,
+  "lat": -19.94899,
+  "lon": -43.93226,
   "approx": true,
-  "src": "bairro"
+  "src": "nominatim-rua"
  },
  "dg-bar-222": {
   "lat": -19.9456523,
@@ -402,82 +402,82 @@
   "src": "nominatim"
  },
  "dg-bar-ideal": {
-  "lat": -19.9765791,
-  "lon": -43.9674165,
+  "lat": -19.97562,
+  "lon": -43.97511,
   "approx": true,
-  "src": "bairro"
+  "src": "nominatim-rua"
  },
  "dg-bar-vertice": {
-  "lat": -19.9315166,
-  "lon": -43.943439,
+  "lat": -19.93467,
+  "lon": -43.94706,
   "approx": true,
-  "src": "bairro"
+  "src": "nominatim-rua"
  },
  "dg-bar-da-lora-savassi": {
-  "lat": -19.937246,
-  "lon": -43.9355817,
-  "approx": true,
-  "src": "bairro"
+  "lat": -19.9387,
+  "lon": -43.93858,
+  "approx": false,
+  "src": "nominatim"
  },
  "dg-bar-do-kanto": {
-  "lat": -19.937246,
-  "lon": -43.9355817,
-  "approx": true,
-  "src": "bairro"
+  "lat": -19.93922,
+  "lon": -43.93857,
+  "approx": false,
+  "src": "nominatim"
  },
  "dg-bar-do-sergio-ii": {
-  "lat": -19.8912995,
-  "lon": -43.9417132,
+  "lat": -19.88329,
+  "lon": -43.93997,
   "approx": true,
-  "src": "bairro"
+  "src": "nominatim-rua"
  },
  "dg-bar-do-tiao": {
-  "lat": -19.9242039,
-  "lon": -43.9623499,
+  "lat": -19.93063,
+  "lon": -43.96499,
   "approx": true,
-  "src": "bairro"
+  "src": "nominatim-rua"
  },
  "dg-ali-ba-bar-contorno": {
-  "lat": -19.9315166,
-  "lon": -43.943439,
+  "lat": -19.92755,
+  "lon": -43.94062,
   "approx": true,
-  "src": "bairro"
+  "src": "nominatim-rua"
  },
  "dg-bar-do-mago": {
-  "lat": -19.9096053,
-  "lon": -43.9175098,
+  "lat": -19.90769,
+  "lon": -43.91386,
   "approx": true,
-  "src": "bairro"
+  "src": "nominatim-rua"
  },
  "dg-barolio-356": {
-  "lat": -19.9900458,
-  "lon": -43.9631249,
-  "approx": true,
-  "src": "bairro"
+  "lat": -19.98906,
+  "lon": -43.95699,
+  "approx": false,
+  "src": "nominatim"
  },
  "dg-barolio-savassi": {
-  "lat": -19.937246,
-  "lon": -43.9355817,
+  "lat": -19.93836,
+  "lon": -43.9294,
   "approx": true,
-  "src": "bairro"
+  "src": "nominatim-rua"
  },
  "dg-baxo-bar": {
-  "lat": -19.9325162,
-  "lon": -43.9273183,
+  "lat": -19.939,
+  "lon": -43.93731,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-bebedouro-356": {
-  "lat": -19.9900458,
-  "lon": -43.9631249,
-  "approx": true,
-  "src": "bairro"
+  "lat": -19.98906,
+  "lon": -43.95699,
+  "approx": false,
+  "src": "nominatim"
  },
  "dg-beco-ditalia": {
-  "lat": -19.9148921,
-  "lon": -43.9170461,
+  "lat": -19.91214,
+  "lon": -43.92102,
   "approx": true,
-  "src": "bairro"
+  "src": "nominatim-rua"
  },
  "dg-beerstock-pub": {
   "lat": -19.9739092,
@@ -486,28 +486,28 @@
   "src": "nominatim"
  },
  "dg-beji-sushi-veg": {
-  "lat": -19.9193308,
-  "lon": -43.9403488,
+  "lat": -19.91969,
+  "lon": -43.94423,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-belo-cafe": {
-  "lat": -19.937246,
-  "lon": -43.9355817,
-  "approx": true,
-  "src": "bairro"
+  "lat": -19.93814,
+  "lon": -43.93826,
+  "approx": false,
+  "src": "photon"
  },
  "dg-benjamin-bar-e-parrilla": {
-  "lat": -19.9143045,
-  "lon": -43.979356,
+  "lat": -19.9192,
+  "lon": -43.96927,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-benvindo": {
-  "lat": -19.9315166,
-  "lon": -43.943439,
-  "approx": true,
-  "src": "bairro"
+  "lat": -19.93645,
+  "lon": -43.94202,
+  "approx": false,
+  "src": "photon"
  },
  "dg-berilo": {
   "lat": -19.9387593,
@@ -516,64 +516,64 @@
   "src": "nominatim"
  },
  "dg-berrys-iced-food-castelo": {
-  "lat": -19.8793017,
-  "lon": -43.9995988,
+  "lat": -19.88185,
+  "lon": -43.99934,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-berrys-iced-food-omh": {
-  "lat": -19.9325162,
-  "lon": -43.9273183,
+  "lat": -19.9392,
+  "lon": -43.93245,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-berco-da-tereza": {
-  "lat": -19.9148921,
-  "lon": -43.9170461,
+  "lat": -19.91485,
+  "lon": -43.90959,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-bistro-home": {
-  "lat": -19.9900458,
-  "lon": -43.9631249,
-  "approx": true,
-  "src": "bairro"
+  "lat": -19.9906,
+  "lon": -43.95815,
+  "approx": false,
+  "src": "photon"
  },
  "dg-bolos-de-julieta": {
-  "lat": -19.856814,
-  "lon": -43.9676434,
+  "lat": -19.86428,
+  "lon": -43.97904,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-bordo-gastro-vino": {
-  "lat": -19.9325162,
-  "lon": -43.9273183,
+  "lat": -19.93181,
+  "lon": -43.92429,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-boteco-fiado-sante": {
-  "lat": -19.9096053,
-  "lon": -43.9175098,
+  "lat": -19.91295,
+  "lon": -43.9183,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-boteco-novo": {
-  "lat": -19.9769783,
-  "lon": -44.0185469,
+  "lat": -19.97952,
+  "lon": -44.02254,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-botanico-mangabeiras": {
-  "lat": -19.9554344,
-  "lon": -43.9116092,
+  "lat": -19.95359,
+  "lon": -43.9122,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-burger-na-brasa": {
-  "lat": -19.9241216,
-  "lon": -43.989502,
+  "lat": -19.92114,
+  "lon": -43.98608,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-butecos-bar": {
   "lat": -19.8439129,
@@ -588,10 +588,10 @@
   "src": "nominatim"
  },
  "dg-cabana-restaurante-argentino": {
-  "lat": -19.9315166,
-  "lon": -43.943439,
-  "approx": true,
-  "src": "bairro"
+  "lat": -19.92812,
+  "lon": -43.94735,
+  "approx": false,
+  "src": "photon"
  },
  "dg-cabana-portena-diamond-mall": {
   "lat": -19.9315166,
@@ -600,22 +600,22 @@
   "src": "bairro"
  },
  "dg-cabernet-butiquim": {
-  "lat": -19.9325162,
-  "lon": -43.9273183,
+  "lat": -19.93779,
+  "lon": -43.93964,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-cabruka-restaurante": {
-  "lat": -19.9325162,
-  "lon": -43.9273183,
-  "approx": true,
-  "src": "bairro"
+  "lat": -19.93219,
+  "lon": -43.92506,
+  "approx": false,
+  "src": "photon"
  },
  "dg-cafe-verly": {
-  "lat": -19.937246,
-  "lon": -43.9355817,
+  "lat": -19.93645,
+  "lon": -43.93724,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-cafe-com-letras": {
   "lat": -19.9377855,
@@ -624,148 +624,148 @@
   "src": "nominatim"
  },
  "dg-cafe-das-flores": {
-  "lat": -19.9315166,
-  "lon": -43.943439,
+  "lat": -19.92913,
+  "lon": -43.94137,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-caldos-da-vizinhanca--casa-riva": {
-  "lat": -19.9632256,
-  "lon": -43.945101,
+  "lat": -19.9651,
+  "lon": -43.94944,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-camp-town-burger": {
-  "lat": -19.9096053,
-  "lon": -43.9175098,
+  "lat": -19.9114,
+  "lon": -43.91841,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-canela-amarela": {
-  "lat": -19.9396376,
-  "lon": -43.9586691,
+  "lat": -19.93378,
+  "lon": -43.95911,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-cantina-azul": {
-  "lat": -19.937246,
-  "lon": -43.9355817,
+  "lat": -19.93142,
+  "lon": -43.93233,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-canto-de-mainha": {
-  "lat": -19.9765791,
-  "lon": -43.9674165,
+  "lat": -19.96726,
+  "lon": -43.96478,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-caprese-pizza-e-birra": {
-  "lat": -19.9632256,
-  "lon": -43.945101,
+  "lat": -19.96153,
+  "lon": -43.94623,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-carimbo-santa-tereza": {
-  "lat": -19.9148921,
-  "lon": -43.9170461,
+  "lat": -19.91624,
+  "lon": -43.91124,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-carmnella-pizza--pasta-presencial": {
-  "lat": -19.8793017,
-  "lon": -43.9995988,
+  "lat": -19.89225,
+  "lon": -43.99628,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-carpa-koi-duo": {
-  "lat": -19.9384767,
-  "lon": -43.9506601,
+  "lat": -19.93731,
+  "lon": -43.94723,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-casa-arthur": {
-  "lat": -19.9433294,
-  "lon": -43.9434203,
+  "lat": -19.93961,
+  "lon": -43.94447,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-casa-azeite": {
-  "lat": -19.9127464,
-  "lon": -43.9302006,
+  "lat": -19.91829,
+  "lon": -43.92871,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-casa-baanko": {
-  "lat": -19.9325162,
-  "lon": -43.9273183,
-  "approx": true,
-  "src": "bairro"
+  "lat": -19.9364,
+  "lon": -43.92749,
+  "approx": false,
+  "src": "photon"
  },
  "dg-casa-calixto": {
-  "lat": -19.937246,
-  "lon": -43.9355817,
+  "lat": -19.94029,
+  "lon": -43.93611,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-casa-duca": {
-  "lat": -19.9127464,
-  "lon": -43.9302006,
+  "lat": -19.91198,
+  "lon": -43.92503,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-casa-gabo": {
-  "lat": -19.9325162,
-  "lon": -43.9273183,
-  "approx": true,
-  "src": "bairro"
+  "lat": -19.93698,
+  "lon": -43.93609,
+  "approx": false,
+  "src": "photon"
  },
  "dg-casa-venezuela-bistro": {
-  "lat": -19.9325162,
-  "lon": -43.9273183,
+  "lat": -19.9392,
+  "lon": -43.93245,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-uva": {
-  "lat": -19.9442583,
-  "lon": -43.9284141,
+  "lat": -19.94264,
+  "lon": -43.92992,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-casa-do-churrasco": {
-  "lat": -19.9632256,
-  "lon": -43.945101,
+  "lat": -19.96232,
+  "lon": -43.95001,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-casa-dus-amigos": {
-  "lat": -19.9237686,
-  "lon": -43.9212458,
+  "lat": -19.92187,
+  "lon": -43.92085,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-cae-restaurante-bar": {
-  "lat": -19.9493624,
-  "lon": -43.9325869,
-  "approx": true,
-  "src": "bairro"
+  "lat": -19.94128,
+  "lon": -43.93128,
+  "approx": false,
+  "src": "photon"
  },
  "dg-cervejaria-cultura": {
-  "lat": -19.8995287,
-  "lon": -43.9373973,
+  "lat": -19.90176,
+  "lon": -43.93764,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-cervejaria-fillys": {
-  "lat": -19.8793017,
-  "lon": -43.9995988,
-  "approx": true,
-  "src": "bairro"
+  "lat": -19.87469,
+  "lon": -43.99848,
+  "approx": false,
+  "src": "photon"
  },
  "dg-charcutaria-tapera": {
-  "lat": -19.9193308,
-  "lon": -43.9403488,
+  "lat": -19.91969,
+  "lon": -43.94423,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-chef-house-steak-gourmet-castelo": {
   "lat": -19.8793017,
@@ -774,16 +774,16 @@
   "src": "bairro"
  },
  "dg-cheirin-bao-anchieta": {
-  "lat": -19.9490187,
-  "lon": -43.9269053,
-  "approx": true,
-  "src": "bairro"
+  "lat": -19.95113,
+  "lon": -43.92846,
+  "approx": false,
+  "src": "photon"
  },
  "dg-cheirin-bao-santo-agostinho": {
-  "lat": -19.9264632,
-  "lon": -43.9489377,
+  "lat": -19.93328,
+  "lon": -43.95089,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-cheirin-bao-belvedere": {
   "lat": -19.9802752,
@@ -792,118 +792,118 @@
   "src": "bairro"
  },
  "dg-cheirin-bao-boa-viagem": {
-  "lat": -19.9193308,
-  "lon": -43.9403488,
+  "lat": -19.92436,
+  "lon": -43.944,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-cheirin-bao-buritis": {
-  "lat": -19.9765791,
-  "lon": -43.9674165,
-  "approx": true,
-  "src": "bairro"
+  "lat": -19.97642,
+  "lon": -43.97759,
+  "approx": false,
+  "src": "photon"
  },
  "dg-cheirin-bao-floresta": {
-  "lat": -19.9127464,
-  "lon": -43.9302006,
+  "lat": -19.91378,
+  "lon": -43.93188,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-cheirin-bao-funcionarios": {
-  "lat": -19.9325162,
-  "lon": -43.9273183,
+  "lat": -19.93184,
+  "lon": -43.92419,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-cheirin-bao-lourdes": {
-  "lat": -19.9315166,
-  "lon": -43.943439,
+  "lat": -19.93039,
+  "lon": -43.94553,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-cheirin-bao-praca-da-liberdade": {
-  "lat": -19.9315166,
-  "lon": -43.943439,
+  "lat": -19.92768,
+  "lon": -43.93822,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-cheirin-bao-prudente-de-morais": {
-  "lat": -19.9458741,
-  "lon": -43.9512286,
+  "lat": -19.94614,
+  "lon": -43.94933,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-cheirin-bao-santa-efigencia": {
-  "lat": -19.9237686,
-  "lon": -43.9212458,
+  "lat": -19.92471,
+  "lon": -43.92231,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-cheirin-bao-savassi": {
-  "lat": -19.937246,
-  "lon": -43.9355817,
+  "lat": -19.93147,
+  "lon": -43.93372,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-cheirin-bao-shopping-cidade": {
-  "lat": -19.9193308,
-  "lon": -43.9403488,
+  "lat": -19.92094,
+  "lon": -43.93912,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-cheirin-bao-silva-lobo": {
-  "lat": -19.9413172,
-  "lon": -43.9690897,
+  "lat": -19.94037,
+  "lon": -43.96722,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-cheirin-bao-unibh": {
-  "lat": -19.9765791,
-  "lon": -43.9674165,
+  "lat": -19.96804,
+  "lon": -43.96552,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-cia-do-boi-shopping-cidade": {
-  "lat": -19.9193308,
-  "lon": -43.9403488,
+  "lat": -19.92094,
+  "lon": -43.93912,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-cia-do-boi-8mt": {
-  "lat": -19.9493624,
-  "lon": -43.9325869,
-  "approx": true,
-  "src": "bairro"
+  "lat": -19.94532,
+  "lon": -43.93052,
+  "approx": false,
+  "src": "photon"
  },
  "dg-classicb": {
-  "lat": -19.9924221,
-  "lon": -44.0192116,
+  "lat": -19.98651,
+  "lon": -44.02911,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-clube-de-jazz-do-cafe-com-letras": {
-  "lat": -19.9325162,
-  "lon": -43.9273183,
-  "approx": true,
-  "src": "bairro"
+  "lat": -19.93932,
+  "lon": -43.9309,
+  "approx": false,
+  "src": "photon"
  },
  "dg-coco-bambu-del-rey": {
-  "lat": -19.8997005,
-  "lon": -43.9652556,
-  "approx": true,
-  "src": "bairro"
+  "lat": -19.89113,
+  "lon": -43.96773,
+  "approx": false,
+  "src": "photon"
  },
  "dg-contemplaria-do-camarao": {
-  "lat": -19.9242039,
-  "lon": -43.9623499,
+  "lat": -19.92827,
+  "lon": -43.95849,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-cozinha-de-fogo-presencial": {
-  "lat": -19.9802752,
-  "lon": -43.9465701,
-  "approx": true,
-  "src": "bairro"
+  "lat": -19.97491,
+  "lon": -43.94512,
+  "approx": false,
+  "src": "photon"
  },
  "dg-cozinha-santo-antonio": {
   "lat": -19.9445201,
@@ -912,16 +912,16 @@
   "src": "nominatim"
  },
  "dg-dbulltique-parrilla-vinhos-e-cervejaria": {
-  "lat": -19.8793017,
-  "lon": -43.9995988,
-  "approx": true,
-  "src": "bairro"
+  "lat": -19.88003,
+  "lon": -44.00316,
+  "approx": false,
+  "src": "photon"
  },
  "dg-da-vila-creperia": {
-  "lat": -19.8722536,
-  "lon": -43.9829877,
+  "lat": -19.87146,
+  "lon": -43.98679,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-dal-grano": {
   "lat": -19.8568388,
@@ -930,46 +930,46 @@
   "src": "nominatim"
  },
  "dg-deck-165": {
-  "lat": -19.8809274,
-  "lon": -43.9234575,
+  "lat": -19.88118,
+  "lon": -43.92726,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-desaforo-pizza--forno": {
-  "lat": -19.9434426,
-  "lon": -43.9320928,
+  "lat": -19.94314,
+  "lon": -43.93142,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-distrito-pizza": {
-  "lat": -19.9325162,
-  "lon": -43.9273183,
-  "approx": true,
-  "src": "bairro"
+  "lat": -19.93778,
+  "lon": -43.93758,
+  "approx": false,
+  "src": "photon"
  },
  "dg-do-peixe": {
-  "lat": -19.8390847,
-  "lon": -43.977884,
+  "lat": -19.84213,
+  "lon": -43.97591,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-domenico-pizzeria--trattoria": {
-  "lat": -19.937246,
-  "lon": -43.9355817,
+  "lat": -19.93345,
+  "lon": -43.93348,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-dona-carola": {
-  "lat": -19.9148921,
-  "lon": -43.9170461,
+  "lat": -19.9148,
+  "lon": -43.92304,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-dona-flo-mercado-novo": {
-  "lat": -19.9193308,
-  "lon": -43.9403488,
+  "lat": -19.91969,
+  "lon": -43.94423,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-dona-fulo": {
   "lat": -19.9274851,
@@ -978,46 +978,46 @@
   "src": "nominatim"
  },
  "dg-dona-lucinha-presencial": {
-  "lat": -19.937246,
-  "lon": -43.9355817,
+  "lat": -19.94029,
+  "lon": -43.93611,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-dope-baked": {
-  "lat": -19.947659,
-  "lon": -43.9375095,
-  "approx": true,
-  "src": "bairro"
+  "lat": -19.94149,
+  "lon": -43.93757,
+  "approx": false,
+  "src": "photon"
  },
  "dg-dumanga-comidaria-baiana": {
-  "lat": -19.9315166,
-  "lon": -43.943439,
-  "approx": true,
-  "src": "bairro"
+  "lat": -19.93739,
+  "lon": -43.94437,
+  "approx": false,
+  "src": "photon"
  },
  "dg-eats": {
-  "lat": -19.8997005,
-  "lon": -43.9652556,
-  "approx": true,
-  "src": "bairro"
+  "lat": -19.89232,
+  "lon": -43.96772,
+  "approx": false,
+  "src": "photon"
  },
  "dg-elis-bar": {
-  "lat": -19.9765791,
-  "lon": -43.9674165,
+  "lat": -19.97561,
+  "lon": -43.97227,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-emporio-da-picanha": {
-  "lat": -19.9241216,
-  "lon": -43.989502,
+  "lat": -19.92155,
+  "lon": -43.98598,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-esquina-sante": {
-  "lat": -19.9148921,
-  "lon": -43.9170461,
+  "lat": -19.91496,
+  "lon": -43.90984,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-est-est-est-ristorante-italiano--savassi": {
   "lat": -19.9321928,
@@ -1026,190 +1026,190 @@
   "src": "nominatim"
  },
  "dg-eu-te-amo-burger-buritis": {
-  "lat": -19.9632256,
-  "lon": -43.945101,
+  "lat": -19.9723,
+  "lon": -43.94595,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-eu-te-amo-burger": {
-  "lat": -19.9554344,
-  "lon": -43.9116092,
+  "lat": -19.94882,
+  "lon": -43.91895,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-farinharia-pizza--co": {
-  "lat": -19.9802752,
-  "lon": -43.9465701,
-  "approx": true,
-  "src": "bairro"
+  "lat": -19.9703,
+  "lon": -43.94323,
+  "approx": false,
+  "src": "photon"
  },
  "dg-farinharia-pizza--co-casa-verona": {
-  "lat": -19.856814,
-  "lon": -43.9676434,
+  "lat": -19.86428,
+  "lon": -43.97904,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-fuba-bar-e-comida": {
-  "lat": -19.9325162,
-  "lon": -43.9273183,
+  "lat": -19.93645,
+  "lon": -43.93724,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-gastro-hub": {
-  "lat": -19.9405557,
-  "lon": -43.918423,
+  "lat": -19.93187,
+  "lon": -43.92408,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-gelateria-borelli-shopping-boulevard": {
-  "lat": -19.9237686,
-  "lon": -43.9212458,
-  "approx": true,
-  "src": "bairro"
+  "lat": -19.9207,
+  "lon": -43.92024,
+  "approx": false,
+  "src": "photon"
  },
  "dg-gelateria-borelli-shopping-del-rey": {
-  "lat": -19.8997005,
-  "lon": -43.9652556,
-  "approx": true,
-  "src": "bairro"
+  "lat": -19.89113,
+  "lon": -43.96773,
+  "approx": false,
+  "src": "photon"
  },
  "dg-la-macelleria-anchieta": {
-  "lat": -19.9490187,
-  "lon": -43.9269053,
-  "approx": true,
-  "src": "bairro"
+  "lat": -19.95226,
+  "lon": -43.92713,
+  "approx": false,
+  "src": "photon"
  },
  "dg-giaco-pizzaria": {
-  "lat": -19.9242039,
-  "lon": -43.9623499,
+  "lat": -19.92234,
+  "lon": -43.95887,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-giardino-la-macelleria": {
-  "lat": -19.9315166,
-  "lon": -43.943439,
-  "approx": true,
-  "src": "bairro"
+  "lat": -19.93807,
+  "lon": -43.94222,
+  "approx": false,
+  "src": "photon"
  },
  "dg-glouton": {
-  "lat": -19.9315166,
-  "lon": -43.943439,
+  "lat": -19.93149,
+  "lon": -43.94412,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-goncalves-bar": {
-  "lat": -19.937246,
-  "lon": -43.9355817,
+  "lat": -19.93122,
+  "lon": -43.93748,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-gujorebar": {
-  "lat": -19.937246,
-  "lon": -43.9355817,
+  "lat": -19.93721,
+  "lon": -43.93947,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-gumbo-soulfood": {
-  "lat": -19.9193308,
-  "lon": -43.9403488,
+  "lat": -19.92013,
+  "lon": -43.94037,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-hakuna-batata-buritis": {
-  "lat": -19.9765791,
-  "lon": -43.9674165,
+  "lat": -19.97196,
+  "lon": -43.96339,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-hakuna-batata-coreu": {
-  "lat": -19.9241216,
-  "lon": -43.989502,
+  "lat": -19.9265,
+  "lon": -43.98884,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-hakuna-batata-savassi": {
-  "lat": -19.937246,
-  "lon": -43.9355817,
+  "lat": -19.93147,
+  "lon": -43.93372,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-hakuna-batata-shopping-estacao": {
-  "lat": -19.8142089,
-  "lon": -43.9622036,
-  "approx": true,
-  "src": "bairro"
+  "lat": -19.8209,
+  "lon": -43.94746,
+  "approx": false,
+  "src": "photon"
  },
  "dg-hamburgueria-182-savassi": {
-  "lat": -19.9433294,
-  "lon": -43.9434203,
+  "lat": -19.94327,
+  "lon": -43.94111,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-hou-mei": {
-  "lat": -19.9315166,
-  "lon": -43.943439,
+  "lat": -19.93546,
+  "lon": -43.94654,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-indian-gourmet": {
-  "lat": -19.9315166,
-  "lon": -43.943439,
+  "lat": -19.93039,
+  "lon": -43.94553,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-inter-cafe-belvedere": {
-  "lat": -19.9802752,
-  "lon": -43.9465701,
+  "lat": -19.97091,
+  "lon": -43.94129,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-inter-cafe-meeting-shops": {
-  "lat": -19.9802752,
-  "lon": -43.9465701,
+  "lat": -19.9741,
+  "lon": -43.9355,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-jabu-drinkeria": {
-  "lat": -19.9765791,
-  "lon": -43.9674165,
-  "approx": true,
-  "src": "bairro"
+  "lat": -19.96808,
+  "lon": -43.95738,
+  "approx": false,
+  "src": "photon"
  },
  "dg-james-burger": {
-  "lat": -19.937246,
-  "lon": -43.9355817,
-  "approx": true,
-  "src": "bairro"
+  "lat": -19.936,
+  "lon": -43.93765,
+  "approx": false,
+  "src": "photon"
  },
  "dg-jirau-gastrobar": {
-  "lat": -19.9315166,
-  "lon": -43.943439,
+  "lat": -19.92554,
+  "lon": -43.9418,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-juistreet-belvedere": {
-  "lat": -19.9802752,
-  "lon": -43.9465701,
+  "lat": -19.97298,
+  "lon": -43.93737,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-juistreet-fleming": {
-  "lat": -19.8722536,
-  "lon": -43.9829877,
+  "lat": -19.87146,
+  "lon": -43.98679,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-jangal": {
-  "lat": -19.9442583,
-  "lon": -43.9284141,
+  "lat": -19.94288,
+  "lon": -43.92944,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-kanpai-pnn": {
-  "lat": -19.9315166,
-  "lon": -43.943439,
+  "lat": -19.93214,
+  "lon": -43.94419,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-kei-n9f": {
   "lat": -19.9314204,
@@ -1218,28 +1218,28 @@
   "src": "nominatim"
  },
  "dg-kinoko-presencialretirada": {
-  "lat": -19.9765791,
-  "lon": -43.9674165,
+  "lat": -19.96939,
+  "lon": -43.96093,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-kinoko": {
-  "lat": -19.9765791,
-  "lon": -43.9674165,
+  "lat": -19.96939,
+  "lon": -43.96093,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-kolac-confeitaria": {
-  "lat": -19.947659,
-  "lon": -43.9375095,
+  "lat": -19.94269,
+  "lon": -43.93545,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-kopenhagen-raja": {
-  "lat": -19.9384767,
-  "lon": -43.9506601,
+  "lat": -19.94416,
+  "lon": -43.95653,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-korea-chicken-bh-pampulha": {
   "lat": -19.872274,
@@ -1248,10 +1248,10 @@
   "src": "nominatim"
  },
  "dg-la-bayer-chef": {
-  "lat": -19.8997005,
-  "lon": -43.9652556,
+  "lat": -19.89289,
+  "lon": -43.96904,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-la-macelleria-vila-da-serra": {
   "lat": -19.9315166,
@@ -2334,16 +2334,16 @@
   "src": "nominatim"
  },
  "duo-sobar": {
-  "lat": -19.8793017,
-  "lon": -43.9995988,
+  "lat": -19.88405,
+  "lon": -43.99662,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "duo-meatz": {
-  "lat": -19.8793017,
-  "lon": -43.9995988,
+  "lat": -19.89111,
+  "lon": -43.99375,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-espetinhos-do-paulao": {
   "lat": -19.9208,
@@ -2848,5 +2848,47 @@
   "lon": -43.94101,
   "approx": false,
   "src": "nominatim"
+ },
+ "forro:praça de serviços, campus pampulha da ufmg": {
+  "lat": -19.87318,
+  "lon": -43.97385,
+  "approx": true,
+  "src": "nominatim"
+ },
+ "forro:santíssimo lounge, av. heráclito mourão de miranda, 2170, castelo": {
+  "lat": -19.87053,
+  "lon": -43.99899,
+  "approx": true,
+  "src": "photon-rua"
+ },
+ "forro:hainecar, rua antônio bandeira, 31, tupi": {
+  "lat": -19.84453,
+  "lon": -43.91817,
+  "approx": false,
+  "src": "fonte"
+ },
+ "forro:bar bambaré, av. portugal, 555, santa amélia": {
+  "lat": -19.84395,
+  "lon": -43.95814,
+  "approx": true,
+  "src": "photon-rua"
+ },
+ "forro:simbora dançar, av. nossa senhora de fátima, 1924, carlos prates": {
+  "lat": -19.91344,
+  "lon": -43.94746,
+  "approx": true,
+  "src": "photon-rua"
+ },
+ "forro:mirante luzeiro, rua direita, 620, centro histórico, santa luzia": {
+  "lat": -19.7608,
+  "lon": -43.93072,
+  "approx": true,
+  "src": "photon-rua"
+ },
+ "forro:galpão da mimulus, rua ituiutaba, 325, prado": {
+  "lat": -19.91963,
+  "lon": -43.95948,
+  "approx": true,
+  "src": "photon-rua"
  }
 }
