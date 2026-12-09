@@ -25,7 +25,7 @@ h2{font-size:1.15rem;margin:26px 0 10px;font-weight:700}
 .sub{margin:0;color:var(--mut);font-size:.92rem;max-width:68ch}
 .row{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
 :focus-visible{outline:3px solid var(--ipe);outline-offset:2px}
-.tabs{display:flex;gap:4px;margin:14px 0 6px;border-bottom:1px solid var(--linha)}
+.tabs{display:flex;gap:4px;margin:14px 0 6px;border-bottom:1px solid var(--linha);overflow-x:auto;white-space:nowrap}
 .tabs a{padding:9px 12px;text-decoration:none;color:var(--mut);border-bottom:3px solid transparent;margin-bottom:-1px;font-weight:700}
 .tabs a.on{color:var(--tinta);border-bottom-color:var(--ipe)}
 /* semana em ladrilhos */
@@ -80,6 +80,17 @@ background-image:radial-gradient(circle at 0 0,rgba(255,255,255,.18) 0 33%,trans
 .sec-h{margin:22px 0 8px;font-weight:700}
 .sum{background:var(--card);border:1px solid var(--linha);border-radius:10px;padding:12px 14px;font-size:.92rem}
 .ok{color:var(--okc)}.bad{color:var(--warn)}
+.fdia{background:var(--card);border:1px solid var(--linha);border-radius:10px;padding:10px 14px;margin:10px 0}
+.fdia.hoje{border-color:var(--ipe);box-shadow:inset 4px 0 0 var(--ipe)}
+.fdia h3{margin:0 0 4px;font-size:1rem}
+.fdia h3 small{font-weight:400;color:var(--mut);margin-left:6px}
+.fitem{padding:7px 0;border-top:1px solid var(--linha)}
+.fitem:first-of-type{border-top:0}
+.fitem b{font-weight:700}
+.fitem .fm{font-size:.85rem;color:var(--mut)}
+.fitem .acts{display:flex;flex-wrap:wrap;gap:2px 14px;margin-top:2px}
+#forrodias{columns:2 380px;column-gap:12px}
+#forrodias .fdia{break-inside:avoid;margin-top:0}
 .tag{display:inline-block;font-size:.72rem;padding:1px 8px;border-radius:999px;border:1px solid var(--linha);margin-right:4px}
 .tag.chk{color:var(--warn);border-color:var(--warn)}
 /* barra de planos */
@@ -122,7 +133,7 @@ textarea{min-height:100px;font-size:.8rem}
 <body>
 <main>
 <h1>Saídas em BH</h1>
-<nav class="tabs"><a href="#opcoes" id="tab-opcoes">Opções da semana</a><a href="#mapa" id="tab-mapa">Mapa</a><a href="#fontes" id="tab-fontes">Fontes da cidade</a></nav>
+<nav class="tabs"><a href="#opcoes" id="tab-opcoes">Opções da semana</a><a href="#mapa" id="tab-mapa">Mapa</a><a href="#forro" id="tab-forro">Forró</a><a href="#fontes" id="tab-fontes">Fontes da cidade</a></nav>
 <section id="v-opcoes">
 <p class="sub">Toque nos dias em que você está livre. A página sugere doze saídas, e você fica com até três.</p>
 
@@ -176,6 +187,23 @@ textarea{min-height:100px;font-size:.8rem}
 <div class="row" id="mapfiltros" style="margin:8px 0"></div>
 <div id="leafmap"></div>
 <p class="sub" id="mapinfo" style="margin-top:8px"></p>
+</section>
+
+<section id="v-forro" hidden>
+<p class="sub">Forró em BH por dia da semana. Dia e horário mudam, então vale olhar o Instagram antes de ir.</p>
+<div class="row" id="forrofiltro" style="margin:10px 0"></div>
+<div id="forrodias"></div>
+<details>
+<summary>Adicionar um forró</summary>
+<label>Nome</label><input id="fo_nome" placeholder="Ex.: Forró do Bar X">
+<label>Dia</label><select id="fo_dia"></select>
+<label>Local e endereço</label><input id="fo_local">
+<label>Horário</label><input id="fo_hora" placeholder="Ex.: 20h">
+<label>Instagram (só o @, pode ser mais de um separado por espaço)</label><input id="fo_ig" placeholder="@perfil">
+<label>Observação</label><input id="fo_obs" placeholder="Ex.: mensal">
+<div style="margin-top:10px"><button class="btn" data-fact="add">Adicionar</button></div>
+<p class="sub" id="fo_msg"></p>
+</details>
 </section>
 
 <section id="v-fontes" hidden>
@@ -658,15 +686,100 @@ function renderMap(){
   });
   document.getElementById('mapinfo').textContent=n+' ponto(s) no mapa'+(aprox?', '+aprox+' em local aproximado':'')+'.';
 }
+var FORRO=[
+{d:0,nome:'Forró na Praça',local:'Forno da Saudade',ig:['fornodasaudade']},
+{d:1,nome:'Forrozim',local:'Casa Sapucaí',ig:['forrozimbh']},
+{d:1,nome:'Forró de Terça',local:'Mascate Floresta, Av. do Contorno, 1790, Floresta',hora:'20h',ig:['forroterca']},
+{d:2,nome:'Ponto Nordeste',local:'Viaduto',ig:['pontonordeste']},
+{d:2,nome:'Forró da Casinha',local:'Av. Londres, 67, Contagem',ig:['forro.dacasinha']},
+{d:2,nome:'Forró do Padre',ig:['forrodopadre']},
+{d:2,nome:'Forró do Picadeiro',local:'UFMG',hora:'17h às 19h',ig:['picaderro']},
+{d:2,nome:'Forró do @canabrava_albertocintra',ig:['canabrava_albertocintra']},
+{d:3,nome:'Forró Pesado',local:'Bar do Chico, Rua Conselheiro Rocha, 1605, Santa Tereza',hora:'19h',ig:['bar.do.chico_']},
+{d:3,nome:'Ziriguidum',local:'Av. Presidente Carlos Luz, 470, Caiçaras',ig:['ziriguidun_bh']},
+{d:3,nome:'Santíssimo',local:'Castelo',ig:['forrodosantissimooficial']},
+{d:3,nome:'Forró Mania 299',local:'Av. Ver. Cícero Ildefonso, 299, João Pinheiro',ig:['forromania299']},
+{d:3,nome:'Forró da Autêntica',ig:['forrodaautentica']},
+{d:3,nome:'Flor de Mangaio',ig:['flordemangaio','espe.tinhodomagrim']},
+{d:3,nome:'Forró da Vulp',ig:['forro.davulp']},
+{d:4,nome:'Forró do Iate',local:'Pampulha',ig:['forronoiatebh']},
+{d:4,nome:'Bole Bole Forró',obs:'Eventualmente',ig:['boleboleforro']},
+{d:4,nome:'Forró da Casa Rosa',local:'Rua José Ildeu Gramiscelli, 301, Bonfim',ig:['forrodacasarosabh']},
+{d:4,nome:'Forró do @barbambare',local:'Pampulha',ig:['barbambare']},
+{d:4,nome:'Forró do @espe.tinhodomagrim',local:'Venda Nova',ig:['espe.tinhodomagrim']},
+{d:4,nome:'Forró de Casa do @simboradancar',local:'Carlos Prates',ig:['forrodecasabh','simboradancar']},
+{d:5,nome:'Ziriguidum',local:'Av. Presidente Carlos Luz, 470, Caiçaras',ig:['ziriguidun_bh']},
+{d:5,nome:'Sempre Doce',local:'Av. Vilarinho, 3245, Venda Nova',ig:['forro_sempre_doce_oficial']},
+{d:5,nome:'Forró Raiz',local:'Av. Raja Gabáglia, 4678, Santa Lúcia',obs:'Mensal',ig:['forroraizbh_']},
+{d:5,nome:'Forró do @dancaconce',local:'Jaraguá',obs:'Mensal',ig:['dancaconce']},
+{d:6,nome:'Forró do Jângal',local:'Jângal, Rua Outono, 523, Cruzeiro',obs:'DJ e ao vivo',ig:['forrodojangal']},
+{d:6,nome:'Forró do 104',local:'CentoeQuatro, Praça Rui Barbosa, 104, Centro',ig:['forrodo104']},
+{d:6,nome:'Sempre Doce',local:'Av. Vilarinho, 3245, Venda Nova',ig:['forro_sempre_doce_oficial']},
+{d:6,nome:'Forró de Luzia',obs:'Mensal',ig:['forro.de.luzia']},
+{d:6,nome:'Forró da Joaquina',local:'Dona Joaquina, Rua Marília de Dirceu, 226, Lourdes',hora:'18h',ig:['forrodajoaquina']},
+{d:6,nome:'Gira Forró',local:'Contagem',ig:['giraforro']},
+{d:6,nome:'Domingueira do Baila',obs:'Mensal',ig:['bailaroots']}
+];
+var DIAFULL=['Segunda','Terça','Quarta','Quinta','Sexta','Sábado','Domingo'];
+var fo={add:[],filtro:'todos'};
+try{var foraw=localStorage.getItem('forrobh');if(foraw)fo=Object.assign(fo,JSON.parse(foraw))}catch(e){}
+function fosave(){try{localStorage.setItem('forrobh',JSON.stringify({add:fo.add,filtro:fo.filtro}))}catch(e){}}
+function hojeIdx(){return (new Date().getDay()+6)%7}
+function forroItemHtml(x,i){
+  var m=[];if(x.local)m.push(esc(x.local));if(x.hora)m.push(esc(x.hora));if(x.obs)m.push(esc(x.obs));
+  var a=(x.ig||[]).map(function(u){return '<a href="https://www.instagram.com/'+encodeURIComponent(u)+'/" target="_blank" rel="noopener">@'+esc(u)+'</a>'});
+  if(x.local)a.push('<a href="'+mp(x.local+', Belo Horizonte')+'" target="_blank" rel="noopener">Mapa</a>');
+  if(i!=null)a.push('<button class="link" data-fact="del" data-i="'+i+'">Remover</button>');
+  return '<div class="fitem"><b>'+esc(x.nome)+'</b>'+(m.length?'<div class="fm">'+m.join(' · ')+'</div>':'')+'<div class="acts">'+a.join('')+'</div></div>';
+}
+function renderForro(){
+  var hj=hojeIdx(),f=fo.filtro;
+  document.getElementById('forrofiltro').innerHTML=[['todos','Todos os dias'],['hoje','Hoje'],['fds','Sexta a domingo']].map(function(o){return '<button class="chip'+(f===o[0]?' on':'')+'" data-fact="filtro" data-v="'+o[0]+'" aria-pressed="'+(f===o[0])+'">'+o[1]+'</button>'}).join('');
+  var out='';
+  for(var k=0;k<7;k++){
+    var d=(hj+k)%7;
+    if(f==='hoje'&&d!==hj)continue;
+    if(f==='fds'&&d<4)continue;
+    var its=FORRO.filter(function(x){return x.d===d}).map(function(x){return forroItemHtml(x)});
+    fo.add.forEach(function(x,i){if(x.d===d)its.push(forroItemHtml(x,i))});
+    if(!its.length)continue;
+    out+='<div class="fdia'+(d===hj?' hoje':'')+'"><h3>'+DIAFULL[d]+(d===hj?'<small>hoje</small>':'')+'</h3>'+its.join('')+'</div>';
+  }
+  document.getElementById('forrodias').innerHTML=out;
+}
+(function(){
+  document.getElementById('fo_dia').innerHTML=DIAFULL.map(function(n,i){return '<option value="'+i+'">'+n+'</option>'}).join('');
+  document.getElementById('v-forro').addEventListener('click',function(e){
+    var t=e.target.closest('[data-fact]');if(!t)return;
+    var a=t.getAttribute('data-fact');
+    if(a==='filtro'){fo.filtro=t.getAttribute('data-v');fosave();renderForro()}
+    if(a==='del'){fo.add.splice(+t.getAttribute('data-i'),1);fosave();renderForro()}
+    if(a==='add'){
+      var g=function(id){return document.getElementById(id).value.trim()};
+      var msg=document.getElementById('fo_msg');
+      if(!g('fo_nome')){msg.textContent='Falta o nome.';return}
+      var x={d:+document.getElementById('fo_dia').value,nome:g('fo_nome'),ig:g('fo_ig').split(/[\s,]+/).map(function(s){return s.replace(/^@/,'').replace(/^https?:\/\/(www\.)?instagram\.com\//,'').replace(/\/.*$/,'')}).filter(Boolean)};
+      if(g('fo_local'))x.local=g('fo_local');if(g('fo_hora'))x.hora=g('fo_hora');if(g('fo_obs'))x.obs=g('fo_obs');
+      var dup=FORRO.concat(fo.add).some(function(y){return y.d===x.d&&y.nome.toLowerCase()===x.nome.toLowerCase()});
+      if(dup){msg.textContent='Esse forró já está nesse dia.';return}
+      fo.add.push(x);fosave();renderForro();
+      ['fo_nome','fo_local','fo_hora','fo_ig','fo_obs'].forEach(function(id){document.getElementById(id).value=''});
+      msg.textContent='Adicionado em '+DIAFULL[x.d]+'.';
+    }
+  });
+})();
 function rota(){
-  var h=location.hash,f=h==='#fontes',m=h==='#mapa';
-  document.getElementById('v-opcoes').hidden=f||m;
+  var h=location.hash,f=h==='#fontes',m=h==='#mapa',fr=h==='#forro';
+  document.getElementById('v-opcoes').hidden=f||m||fr;
   document.getElementById('v-fontes').hidden=!f;
   document.getElementById('v-mapa').hidden=!m;
-  document.getElementById('tab-opcoes').className=(f||m)?'':'on';
+  document.getElementById('v-forro').hidden=!fr;
+  document.getElementById('tab-opcoes').className=(f||m||fr)?'':'on';
   document.getElementById('tab-fontes').className=f?'on':'';
   document.getElementById('tab-mapa').className=m?'on':'';
+  document.getElementById('tab-forro').className=fr?'on':'';
   if(m){initMap();renderMapFiltros();renderMap()}
+  if(fr)renderForro();
 }
 window.addEventListener('hashchange',rota);
 rota();frender();

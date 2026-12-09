@@ -66,6 +66,10 @@ Todo item (cartão e balão do mapa) ganhou um botão "Google" e, quando encontr
   - Padrão observado: redes e lugares conhecidos (museus, parques, restaurantes grandes) acham fácil; bares e restaurantes pequenos/pouco indexados do Duo Gourmet "todos" costumam não aparecer nos buscadores, não porque não têm Instagram, mas porque a busca não indexa bem. Rodar de novo com outra ferramenta de busca pode achar mais alguns.
 - `scripts/merge-social-results.js <pasta>`: junta arquivos `result-NN.json` (formato `[{key, instagram}]`) numa leva de busca de volta pro `social.json`, sem mexer no `google`.
 
+## Aba Forró
+
+Aba própria (`#forro`) com os pontos de forró por dia da semana, a partir da lista que o usuário mandou em dezembro de 2026 (dados no array `FORRO`, com `d` 0=segunda a 6=domingo, `local`, `hora`, `obs`, `ig` = lista de perfis do Instagram). Não é dado conferido em fonte oficial. Começa pelo dia de hoje e tem filtro Todos/Hoje/Sexta a domingo. O que o usuário adiciona na aba fica no `localStorage` (`forrobh`). Ainda não entra no mapa nem nas sugestões.
+
 ## Pendências
 
 - Dias e regras dos favoritos do Duo: só Trip Food e Buteco do Rod foram conferidos na página oficial do Duo. Os outros 9 vêm das anotações do usuário. A página de cada um está no campo `link`.
