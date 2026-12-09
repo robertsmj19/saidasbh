@@ -1254,10 +1254,10 @@
   "src": "photon-rua"
  },
  "dg-la-macelleria-vila-da-serra": {
-  "lat": -19.9315166,
-  "lon": -43.943439,
+  "lat": -19.93798,
+  "lon": -43.94178,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-la-palma": {
   "lat": -19.855765,
@@ -1272,22 +1272,22 @@
   "src": "nominatim"
  },
  "dg-la-traviata-osteria-sion": {
-  "lat": -19.9493624,
-  "lon": -43.9325869,
+  "lat": -19.95403,
+  "lon": -43.93025,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-la-vinicola-savassi": {
-  "lat": -19.937246,
-  "lon": -43.9355817,
+  "lat": -19.93721,
+  "lon": -43.93947,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-la-vinicola-wine-bar-lourdes": {
-  "lat": -19.9315166,
-  "lon": -43.943439,
+  "lat": -19.92554,
+  "lon": -43.9418,
   "approx": true,
-  "src": "bairro"
+  "src": "photon-rua"
  },
  "dg-ladeira": {
   "lat": -19.9537956,
