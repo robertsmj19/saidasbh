@@ -74,6 +74,12 @@ Aba própria (`#forro`) com os pontos de forró por dia da semana, a partir da l
 
 Mesmo esquema da aba Forró, com o array `SAMBA` (fonte: guia do BHAZ de 2/12/2026, https://bhaz.com.br/guia-bhaz/guia-samba-em-bh/, lido pelo navegador do usuário porque o site recusa leitura automática; o Candiá Bar foi pedido pelo usuário e também está no guia). `d: -1` = dia variável: aparece na aba no grupo "Dia variável", mas não vira item da primeira aba nem ponto no mapa. Campo `preco` opcional por dia (0 = grátis), que vira `byDay` no item. O código das duas abas é genérico (`RODA`, `rodaItems(cat)`, `renderRoda(k)`); o que o usuário adiciona fica em `localStorage` `sambabh`. Coordenadas com chave `samba:` + `local` em minúsculas, buscadas do mesmo jeito que as do forró.
 
+## Bom e barato
+
+Categoria `barato` no `SEED` (ids `bb-*`), com restaurantes baratos que o usuário indicou e confirmou em dezembro de 2026: Mineirinho I, Recanto Mineiro, Cheiro Verde (o da Rua dos Tupis, 495; há outros dois no Centro), Expressa Gula, Mala e Cuia 350 e Pajuca. Endereço, horário e coordenada vêm do Google Maps, consultado pelo navegador do usuário (`src: 'google'` no `COORDS`), por isso `ok:false` ("conferir antes"). `almoco:true` mostra a etiqueta "só almoço" no cartão. Preço ainda `null` em todos (o usuário pode informar). O Pajuca não tem horário no Google.
+
+## Pendências
+
 
 - Dias e regras dos favoritos do Duo: só Trip Food e Buteco do Rod foram conferidos na página oficial do Duo. Os outros 9 vêm das anotações do usuário. A página de cada um está no campo `link`.
 - Conferir em fonte oficial: Igrejinha, Espaço do Conhecimento, Memorial Vale, Palácio da Liberdade, Parque do Palácio, MAP, museus do Circuito Liberdade, PUC, hobbies.

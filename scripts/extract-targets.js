@@ -24,7 +24,7 @@ var DUO = 'Conferir no app se segue parceiro e a oferta vigente.';
 const SEED = eval(grab('var SEED=', '\nvar ICO='));
 const DUOCAT = eval(grab('var DUOCAT=', '\nvar DUOUSADOS='));
 const DUOUSADOS = eval(grab('var DUOUSADOS=', '\nvar duoAll='));
-const EVPAD = eval(grab('var EVPAD=', '\nfunction ymd'));
+const EVPAD = eval(grab('var EVPAD=', html.indexOf('\nvar FORRO=') > html.indexOf('var EVPAD=') ? '\nvar FORRO=' : '\nfunction ymd'));
 
 function eventLugar(local) {
   const lk = String(local || '').toLowerCase();

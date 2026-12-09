@@ -2098,5 +2098,35 @@
   "google": "https://www.google.com/search?q=Parque%20das%20Mangabeiras%20Belo%20Horizonte",
   "instagram": null,
   "checked": false
+ },
+ "bb-mineirinho": {
+  "google": "https://www.google.com/search?q=Mineirinho%20I%20Centro%20Belo%20Horizonte",
+  "instagram": "https://www.instagram.com/restaurantemineirinho1/",
+  "checked": false
+ },
+ "bb-recanto-mineiro": {
+  "google": "https://www.google.com/search?q=Recanto%20Mineiro%20Centro%20Belo%20Horizonte",
+  "instagram": "https://www.instagram.com/recantomineirobh/",
+  "checked": false
+ },
+ "bb-cheiro-verde": {
+  "google": "https://www.google.com/search?q=Cheiro%20Verde%20Centro%20Belo%20Horizonte",
+  "instagram": null,
+  "checked": false
+ },
+ "bb-expressa-gula": {
+  "google": "https://www.google.com/search?q=Expressa%20Gula%20Centro%20Belo%20Horizonte",
+  "instagram": null,
+  "checked": false
+ },
+ "bb-mala-e-cuia": {
+  "google": "https://www.google.com/search?q=Mala%20e%20Cuia%20350%20Centro%20Belo%20Horizonte",
+  "instagram": "https://www.instagram.com/malaecuia350/",
+  "checked": false
+ },
+ "bb-pajuca": {
+  "google": "https://www.google.com/search?q=Pajuca%20Comida%20Mineira%20Savassi%20Belo%20Horizonte",
+  "instagram": null,
+  "checked": false
  }
 }

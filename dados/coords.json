@@ -2776,5 +2776,41 @@
   "lon": -43.90243,
   "approx": true,
   "src": "nominatim-rua"
+ },
+ "bb-mineirinho": {
+  "lat": -19.917332,
+  "lon": -43.936921,
+  "approx": false,
+  "src": "google"
+ },
+ "bb-recanto-mineiro": {
+  "lat": -19.921281,
+  "lon": -43.9410259,
+  "approx": false,
+  "src": "google"
+ },
+ "bb-cheiro-verde": {
+  "lat": -19.9210928,
+  "lon": -43.9416017,
+  "approx": false,
+  "src": "google"
+ },
+ "bb-expressa-gula": {
+  "lat": -19.920753,
+  "lon": -43.9411429,
+  "approx": false,
+  "src": "google"
+ },
+ "bb-mala-e-cuia": {
+  "lat": -19.921837,
+  "lon": -43.9452111,
+  "approx": false,
+  "src": "google"
+ },
+ "bb-pajuca": {
+  "lat": -19.935636,
+  "lon": -43.9373262,
+  "approx": false,
+  "src": "google"
  }
 }
