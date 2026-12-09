@@ -194,3 +194,12 @@
 - EVPAD sem mudança: build-social, embed-social e geocodificação não rodaram. Sem commit.
 - Teste de sintaxe do JS: passou.
 - Tag de backup: backup/pre-update-2026-12-08 (cópia em backups/2026-12-08/).
+
+## 2026-12-09 (rotina diária)
+
+- Fontes: Ziriguidum verificado no navegador do computador (4 eventos em "Próximos eventos": 23/12, 26/12, 30/12 e 2/1, todos já no EVPAD). 3 Preto Bar não verificado: o pedido de permissão do WebFetch para o HojeAli expirou sem resposta; nenhuma outra via foi tentada.
+- Eventos novos: 0.
+- Eventos removidos: 2 (terminaram antes de 25/11): Série BH Instrumental e XXIV Prêmio da Música Instrumental Mineira (24/11), Filarmônica em Câmara 6 (24/11). EVPAD ficou com 48 eventos.
+- social.json regenerado (build-social + embed-social), sem mudança. Sem local novo, geocodificação não rodou.
+- Teste de sintaxe do JS: passou. CRLF preservado.
+- Tag de backup: backup/pre-update-2026-12-09 (cópia em backups/2026-12-09/).
