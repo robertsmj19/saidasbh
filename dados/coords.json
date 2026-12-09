@@ -2430,10 +2430,10 @@
   "src": "cidade"
  },
  "mhnjb-ufmg": {
-  "lat": -19.9208,
-  "lon": -43.9378,
-  "approx": true,
-  "src": "cidade"
+  "lat": -19.89516,
+  "lon": -43.91454,
+  "approx": false,
+  "src": "nominatim"
  },
  "local-zoológico de belo horizonte": {
   "lat": -19.9208,
@@ -2512,5 +2512,149 @@
   "lon": -43.9042993,
   "approx": false,
   "src": "nominatim"
+ },
+ "forro:forno da saudade, rua patrocínio, 1, carlos prates": {
+  "lat": -19.91578,
+  "lon": -43.95151,
+  "approx": true,
+  "src": "nominatim-rua"
+ },
+ "forro:casa sapucaí, rua sapucaí, 303, floresta": {
+  "lat": -19.91674,
+  "lon": -43.9324,
+  "approx": true,
+  "src": "nominatim-rua"
+ },
+ "forro:mascate floresta, av. do contorno, 1790, floresta": {
+  "lat": -19.91471,
+  "lon": -43.92813,
+  "approx": true,
+  "src": "nominatim-rua"
+ },
+ "forro:embaixo do viaduto santa tereza, floresta": {
+  "lat": -19.92094,
+  "lon": -43.93624,
+  "approx": false,
+  "src": "nominatim"
+ },
+ "forro:av. londres, 67, contagem": {
+  "lat": -19.93904,
+  "lon": -44.05256,
+  "approx": false,
+  "src": "nominatim"
+ },
+ "forro:ufmg": {
+  "lat": -19.87318,
+  "lon": -43.97385,
+  "approx": false,
+  "src": "nominatim"
+ },
+ "forro:rua alberto cintra, união": {
+  "lat": -19.88451,
+  "lon": -43.92922,
+  "approx": true,
+  "src": "nominatim-rua"
+ },
+ "forro:bar do chico, rua conselheiro rocha, 1605, santa tereza": {
+  "lat": -19.91033,
+  "lon": -43.91296,
+  "approx": true,
+  "src": "nominatim-rua"
+ },
+ "forro:av. presidente carlos luz, 470, caiçaras": {
+  "lat": -19.87832,
+  "lon": -43.97713,
+  "approx": true,
+  "src": "nominatim-rua"
+ },
+ "forro:castelo": {
+  "lat": -19.8793,
+  "lon": -43.9996,
+  "approx": true,
+  "src": "nominatim-rua"
+ },
+ "forro:av. ver. cícero ildefonso, 299, joão pinheiro": {
+  "lat": -19.92441,
+  "lon": -44.00361,
+  "approx": true,
+  "src": "nominatim-rua"
+ },
+ "forro:a autêntica, rua álvares maciel, 312, santa efigênia": {
+  "lat": -19.92463,
+  "lon": -43.92146,
+  "approx": true,
+  "src": "nominatim-rua"
+ },
+ "forro:av. otacílio negrão de lima, 1350, pampulha": {
+  "lat": -19.8551,
+  "lon": -43.97686,
+  "approx": false,
+  "src": "nominatim"
+ },
+ "forro:forró da casa rosa, rua josé ildeu gramiscelli, 301, bonfim": {
+  "lat": -19.90948,
+  "lon": -43.94798,
+  "approx": true,
+  "src": "nominatim-rua"
+ },
+ "forro:pampulha": {
+  "lat": -19.8638,
+  "lon": -43.97493,
+  "approx": true,
+  "src": "nominatim-rua"
+ },
+ "forro:venda nova": {
+  "lat": -19.81421,
+  "lon": -43.9622,
+  "approx": true,
+  "src": "nominatim-rua"
+ },
+ "forro:carlos prates": {
+  "lat": -19.91355,
+  "lon": -43.96575,
+  "approx": true,
+  "src": "nominatim-rua"
+ },
+ "forro:av. vilarinho, 3245, venda nova": {
+  "lat": -19.80844,
+  "lon": -43.96839,
+  "approx": true,
+  "src": "nominatim-rua"
+ },
+ "forro:av. raja gabáglia, 4678, santa lúcia": {
+  "lat": -19.95399,
+  "lon": -43.95946,
+  "approx": true,
+  "src": "nominatim-rua"
+ },
+ "forro:jaraguá": {
+  "lat": -19.85651,
+  "lon": -43.94985,
+  "approx": true,
+  "src": "nominatim-rua"
+ },
+ "forro:jângal, rua outono, 523, cruzeiro": {
+  "lat": -19.94088,
+  "lon": -43.93168,
+  "approx": true,
+  "src": "nominatim-rua"
+ },
+ "forro:centoequatro, praça rui barbosa, 104, centro": {
+  "lat": -19.91662,
+  "lon": -43.93483,
+  "approx": true,
+  "src": "nominatim-rua"
+ },
+ "forro:dona joaquina, rua marília de dirceu, 226, lourdes": {
+  "lat": -19.93415,
+  "lon": -43.94611,
+  "approx": true,
+  "src": "nominatim-rua"
+ },
+ "forro:contagem": {
+  "lat": -19.91327,
+  "lon": -44.0841,
+  "approx": true,
+  "src": "nominatim-rua"
  }
 }

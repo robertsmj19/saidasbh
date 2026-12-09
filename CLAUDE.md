@@ -68,7 +68,7 @@ Todo item (cartão e balão do mapa) ganhou um botão "Google" e, quando encontr
 
 ## Aba Forró
 
-Aba própria (`#forro`) com os pontos de forró por dia da semana, a partir da lista que o usuário mandou em dezembro de 2026 (dados no array `FORRO`, com `d` 0=segunda a 6=domingo, `local`, `hora`, `obs`, `ig` = lista de perfis do Instagram). Não é dado conferido em fonte oficial. Começa pelo dia de hoje e tem filtro Todos/Hoje/Sexta a domingo. O que o usuário adiciona na aba fica no `localStorage` (`forrobh`). Ainda não entra no mapa nem nas sugestões.
+Aba própria (`#forro`) com os pontos de forró por dia da semana, a partir da lista que o usuário mandou em dezembro de 2026 (dados no array `FORRO`, com `d` 0=segunda a 6=domingo, `local`, `hora`, `obs`, `ig` = lista de perfis do Instagram). Não é dado conferido em fonte oficial. Começa pelo dia de hoje e tem filtro Todos/Hoje/Sexta a domingo. O que o usuário adiciona na aba fica no `localStorage` (`forrobh`). Não entra nas sugestões. Entra no mapa com filtro próprio "Forró": um ponto por `local` (forrós no mesmo endereço dividem o balão), coordenada em `COORDS` com chave `forro:` + `local` em minúsculas. Essas coordenadas foram buscadas no Nominatim pelo navegador embutido do computador do usuário em dezembro de 2026 (o Nominatim fica bloqueado no ambiente de nuvem); `approx` é true quando só achou a rua ou o bairro. Forró sem `local` não aparece no mapa. Cada item tem botão Google (busca por nome + local) e, quando há, `fonte` com o link de onde veio endereço ou horário.
 
 ## Pendências
 
