@@ -203,3 +203,4 @@
 - social.json regenerado (build-social + embed-social), sem mudança. Sem local novo, geocodificação não rodou.
 - Teste de sintaxe do JS: passou. CRLF preservado.
 - Tag de backup: backup/pre-update-2026-12-09 (cópia em backups/2026-12-09/).
+- Complemento do mesmo dia: 3 Preto Bar verificado depois pelo navegador do computador (HojeAli). 3 eventos novos, preço null: Estraga Ceia 2026 do 3PRETO (24/12, 12h), Natal do 3PRETO (25/12, 16h), Último Samba do Ano do 3PRETO (27/12, 16h). Teste de sintaxe passou, CRLF preservado.
