@@ -204,3 +204,12 @@
 - Teste de sintaxe do JS: passou. CRLF preservado.
 - Tag de backup: backup/pre-update-2026-12-09 (cópia em backups/2026-12-09/).
 - Complemento do mesmo dia: 3 Preto Bar verificado depois pelo navegador do computador (HojeAli). 3 eventos novos, preço null: Estraga Ceia 2026 do 3PRETO (24/12, 12h), Natal do 3PRETO (25/12, 16h), Último Samba do Ano do 3PRETO (27/12, 16h). Teste de sintaxe passou, CRLF preservado.
+
+## 2026-12-11 (rotina diária)
+
+- Fontes: Ziriguidum e 3 Preto Bar (HojeAli) verificados no navegador do computador. Ziriguidum: 4 eventos (23/12, 26/12, 30/12, 2/1), todos já no EVPAD; o de 26/12 mudou de link na lets.events (sabado-djs-4 para sabado-04), link atualizado. 3 Preto Bar: 5 eventos, 1 novo.
+- Eventos novos: 1. Samba da Ju - Edição Forró Pé de Samba! (3 Preto Bar, 11/12, 20h30, preço null).
+- Eventos removidos: 4 (terminaram antes de 27/11): Projeto Quintalzinho no Jângal (26/11), Quinta: DJ Vhinny convida (26/11), Lírico na Cidade (25/11), Final de Ano, Coral Sesc (25/11). EVPAD ficou com 48 eventos.
+- social.json regenerado (build-social + embed-social), sem mudança. Local já tinha coordenada, geocodificação não rodou.
+- Teste de sintaxe do JS: passou. CRLF preservado.
+- Tag de backup: backup/pre-update-2026-12-11 (cópia em backups/2026-12-11/).
