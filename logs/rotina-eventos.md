@@ -222,3 +222,12 @@
 - social.json regenerado (build-social + embed-social), sem mudança. Sem local novo, geocodificação não rodou.
 - Teste de sintaxe do JS: passou. CRLF preservado.
 - Tag de backup: backup/pre-update-2026-12-12 (cópia em backups/2026-12-12/).
+
+## 2026-12-13 (rotina diária)
+
+- Fontes: Ziriguidum e 3 Preto Bar (HojeAli) verificados no navegador do computador. Ziriguidum: 4 eventos (23/12, 26/12, 30/12, 2/1), todos já no EVPAD. 3 Preto Bar: 4 eventos (13/12, 24/12, 25/12, 27/12), todos já no EVPAD.
+- Eventos novos: 0.
+- Eventos removidos: 1 (terminou antes de 29/11): Especial de aniversário Vhinny, Trio Dona Zefa (Ziriguidum, 28/11). EVPAD ficou com 46 eventos.
+- social.json regenerado (build-social + embed-social), sem mudança. Sem local novo, geocodificação não rodou.
+- Teste de sintaxe do JS: passou. CRLF preservado.
+- Tag de backup: backup/pre-update-2026-12-13 (cópia em backups/2026-12-13/).
