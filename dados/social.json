@@ -2158,5 +2158,20 @@
   "google": "https://www.google.com/search?q=Teatro%20do%20Centro%20Cultural%20Unimed-BH%20Minas%20Lourdes%20Belo%20Horizonte",
   "instagram": null,
   "checked": false
+ },
+ "local-teatro marília, santa efigênia": {
+  "google": "https://www.google.com/search?q=Teatro%20Mar%C3%ADlia%2C%20Santa%20Efig%C3%AAnia%20Belo%20Horizonte",
+  "instagram": null,
+  "checked": false
+ },
+ "local-centro de arte popular, lourdes": {
+  "google": "https://www.google.com/search?q=Centro%20de%20Arte%20Popular%2C%20Lourdes%20Belo%20Horizonte",
+  "instagram": null,
+  "checked": false
+ },
+ "local-cine theatro brasil vallourec, centro": {
+  "google": "https://www.google.com/search?q=Cine%20Theatro%20Brasil%20Vallourec%2C%20Centro%20Belo%20Horizonte",
+  "instagram": null,
+  "checked": false
  }
 }

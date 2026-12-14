@@ -2890,5 +2890,23 @@
   "lon": -43.95948,
   "approx": true,
   "src": "photon-rua"
+ },
+ "local-teatro marília, santa efigênia": {
+  "lat": -19.9263486,
+  "lon": -43.931742,
+  "approx": false,
+  "src": "nominatim"
+ },
+ "local-centro de arte popular, lourdes": {
+  "lat": -19.9303003,
+  "lon": -43.9398923,
+  "approx": false,
+  "src": "nominatim"
+ },
+ "local-cine theatro brasil vallourec, centro": {
+  "lat": -19.9193308,
+  "lon": -43.9403488,
+  "approx": true,
+  "src": "bairro"
  }
 }

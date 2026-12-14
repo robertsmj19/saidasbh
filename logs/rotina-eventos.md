@@ -231,3 +231,14 @@
 - social.json regenerado (build-social + embed-social), sem mudança. Sem local novo, geocodificação não rodou.
 - Teste de sintaxe do JS: passou. CRLF preservado.
 - Tag de backup: backup/pre-update-2026-12-13 (cópia em backups/2026-12-13/).
+
+## 2026-12-14 (rotina semanal, semana de 14 a 20/12)
+
+- Fontes (de 7): 7 abriram, com cobertura parcial. Portal BH /eventos: 2 eventos (só a página 1 de 7); Portal BH /eventos/gratuitos: erro 404; Clib: 2 (páginas 1 e 2 de 16); Circuito Liberdade: 4 (só a primeira de duas páginas, todos do CCBB); Palácio das Artes: 4; CCBB BH: 4 (o "Carregar mais" não abriu); Sesc Minas: 1; Cine Santa Tereza: 1 (item agregado). Clube de Jazz do Café não resolveu (domínio bloqueado na rede da sessão).
+- Eventos propostos: 14. Já existiam no EVPAD e não foram duplicados: Viva Mauricio, A Alma Boa de Setsuan, Feira Pindorama. Descartado na triagem: 24º MUMIA (a página só diz "dezembro", sem dias). Enviados à revisão: 10. Aprovados: 9. Reprovado: 1.
+- Reprovado: Cine Santa Tereza, programação de 15 a 20/12. A página diz que a programação é gratuita e a entrada estava com preco null, e a regra é descartar o reprovado em vez de refazer. Fica para a próxima rodada com preco 0.
+- Eventos novos: 9 (Exposição de Longa Duração do CCBB, A Vingança das Ninfas, Concertos de Natal OSMG, Mundos Fantásticos, A Vida de Brian, Dois Franciscos, FIT BH Ato 1, Exposição Ju Cabeleireiro, Mibh Baden e Vinicius).
+- Eventos antigos removidos: 2 (terminaram antes de 30/11): Mostra de cinema Entre Cantos e Resistências, Caldeirão do Simplicidade + Arlindinho e Banda.
+- Coordenadas novas: Teatro Marília, Centro de Arte Popular (exatas) e Cine Theatro Brasil Vallourec (aproximada, bairro). Conferidas, coerentes com o endereço. social.json regenerado.
+- Teste de sintaxe do JS: passou. CRLF preservado.
+- Tag de backup: backup/pre-update-2026-12-14 (cópia em backups/2026-12-14/).
