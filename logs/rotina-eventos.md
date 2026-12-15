@@ -242,3 +242,11 @@
 - Coordenadas novas: Teatro Marília, Centro de Arte Popular (exatas) e Cine Theatro Brasil Vallourec (aproximada, bairro). Conferidas, coerentes com o endereço. social.json regenerado.
 - Teste de sintaxe do JS: passou. CRLF preservado.
 - Tag de backup: backup/pre-update-2026-12-14 (cópia em backups/2026-12-14/).
+
+## 2026-12-15 (rotina diária)
+
+- Fontes verificadas (navegador do computador do usuário): Ziriguidum (https://lets.events/organizer/ziriguidunculturalbh) e 3 Preto Bar (https://hojeali.com/belo-horizonte-mg/local/3-preto-bar/).
+- Eventos novos: Ziriguidum, "Quinta: DJ Vhinny" (17/12, 22h, https://lets.events/e/quinta-dj-vhinny-40/) e "Sexta: Direto da Vitrola com os DJs Vhinny, Paulinho (SP) e Ehsan (Munique)" (18/12, 22h, https://lets.events/e/sexta-edicao-direto-da-vitrola-com-os-djs-vhinny-paulinho-sp-e-ehsan-munique/). 3 Preto: nada novo (Estraga Ceia, Natal e Último Samba do Ano já estavam no EVPAD).
+- Removidos (mais de 14 dias): Recital da Academia Filarmônica (30/11).
+- build-social e embed-social rodados; sem local novo, geocode não rodado. Teste de sintaxe do JS: ok.
+- Backup: tag backup/pre-update-2026-12-15, cópias em backups/2026-12-15/.
