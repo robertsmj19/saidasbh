@@ -258,3 +258,11 @@
 - Removidos (mais de 14 dias): Concertos da Liberdade: Juventude e Fantasia (2/12), Quarta Jack! Harde + Velotrol (2/12). EVPAD ficou com 55 eventos.
 - build-social e embed-social rodados; sem local novo, geocode não rodado. Teste de sintaxe do JS: ok. CRLF preservado.
 - Backup: tag backup/pre-update-2026-12-17, cópias em backups/2026-12-17/.
+
+## 2026-12-18 (rotina diária)
+
+- Fontes verificadas (navegador do computador do usuário): Ziriguidum (https://lets.events/organizer/ziriguidunculturalbh), 5 eventos (18/12 a 2/1), todos já no EVPAD; 3 Preto Bar (https://hojeali.com/belo-horizonte-mg/local/3-preto-bar/), 8 eventos.
+- Eventos novos (3 Preto): "Samba Tradicional - O Melhor Sábado do Mundo" (19/12, 18h), "Caldeirão do Simplicidade + Samba da Januário" (20/12, 16h).
+- Removidos (mais de 14 dias): Quinta: DJ Vhinny convida, Quintalzinho do Jângal + Índio, Lírico no Museu, Concerto de Final de Ano da Orquestra de Câmara Sesc (todos 3/12). EVPAD ficou com 53 eventos.
+- build-social e embed-social rodados; sem local novo, geocode não rodado. Teste de sintaxe do JS: ok. CRLF preservado.
+- Backup: tag backup/pre-update-2026-12-18, cópias em backups/2026-12-18/.
