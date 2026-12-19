@@ -266,3 +266,11 @@
 - Removidos (mais de 14 dias): Quinta: DJ Vhinny convida, Quintalzinho do Jângal + Índio, Lírico no Museu, Concerto de Final de Ano da Orquestra de Câmara Sesc (todos 3/12). EVPAD ficou com 53 eventos.
 - build-social e embed-social rodados; sem local novo, geocode não rodado. Teste de sintaxe do JS: ok. CRLF preservado.
 - Backup: tag backup/pre-update-2026-12-18, cópias em backups/2026-12-18/.
+
+## 2026-12-19 (rotina diária)
+
+- Fontes verificadas (navegador do computador do usuário): Ziriguidum (https://lets.events/organizer/ziriguidunculturalbh), 4 eventos (23/12 a 2/1), todos já no EVPAD; 3 Preto Bar (https://hojeali.com/belo-horizonte-mg/local/3-preto-bar/), 7 eventos, todos já no EVPAD.
+- Eventos novos: 0. Corrigido o link do HojeAli de "Primeiro Samba do Ano: aniversário de 5 anos da Resenha do Edgar" (1/1), que mudou de endereço na página da casa.
+- Removidos (mais de 14 dias): Rock Friday: Mixtape & Lurex, Festival de Cinema Francês do Brasil: A Casa das Mulheres, Show com a Roda do Raul (todos 4/12). EVPAD ficou com 50 eventos.
+- build-social e embed-social rodados, sem mudança; sem local novo, geocode não rodado. Teste de sintaxe do JS: ok. CRLF preservado.
+- Backup: tag backup/pre-update-2026-12-19, cópias em backups/2026-12-19/.
